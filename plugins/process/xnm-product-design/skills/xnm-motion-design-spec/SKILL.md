@@ -30,6 +30,12 @@ Use without asking what the project says about its technology and design system 
 - The agreed direction for motion, if there is one. Whether something should move at all, and in which manner for this brand and beside these pictures: `imagery-and-motion.md` in the references of `xnm-art-direction`.
 
 ## Process
+Told that something is slow, jumps or feels wrong: the cause comes first, as likely until seen, with the check that shows it (film it at a tenth of the speed; the platform's frame tool).
+   | They say | Look for |
+   |---|---|
+   | sluggish | work or a request before the first frame; a curve that starts slowly; too long; content that waits for the movement to end |
+   | jumps | starts from the beginning when turned round or caught; two animations on one value; text, pictures or the keyboard arrive and change the height on the way |
+   | stutters | place or size moved by left, width, height or margin instead of transform; shadow or blur animated; the page behind drawn anew with every step; only on weak devices |
 1. **Give each motion a purpose** from this list, or remove it:
    | Purpose | Example |
    |---|---|
@@ -58,10 +64,11 @@ Use without asking what the project says about its technology and design system 
    | Opacity or colour only | Linear | `linear` |
    These are the standard set of Material 3. `(0, 0, 0.2, 1)`, `(0.4, 0, 1, 1)` and `(0.4, 0, 0.2, 1)` are its older set, now named legacy: keep them in a product that has them, choose them for nothing new. Overshoot only where the brand character asks for it, never on error or on anything urgent.
 4. **Choreograph.** One focal movement at a time. Related elements move together; a list may stagger by 20 to 40 ms per item, capped so that the whole takes no longer than `slow`. Outgoing content leaves before incoming content arrives, or they cross-fade.
+   What belongs to a moving thing is tied to its place, not to a clock of its own: the dimming follows how far the sheet is open, also under the finger.
    Say for each movement what happens when it is broken off, turned round or started again: from where it is, never from the beginning; the control answers meanwhile (`changing-state.md` of `xnm-microinteraction-design`). Values are recommendations until they ran on a device.
 5. **Design the reduced-motion version** for people who ask their system for less motion: replace movement, scaling and parallax with a short fade or an instant change; keep feedback and state changes visible. Anything that moves for more than 5 seconds on its own can be paused.
 6. **Protect performance.** Animate position, scale, rotation and opacity; avoid animating layout. A motion that cannot hold the display's frame rate on the weakest target device is simplified.
-7. **Write the spec table** and name tokens, so that the same values are used everywhere. A whole one, from the trigger to the way back: `references/example.md`.
+7. **Write the spec table** and name tokens, so that the same values are used everywhere. Developers asked: each value also as the line they type on their platform. Where a part of the system (sheet, dialog, page change) already moves, say "keep it" and give values only for what is built. A whole one, from the trigger to the way back: `references/example.md`.
 
 ## Rules
 | Code | Rule |

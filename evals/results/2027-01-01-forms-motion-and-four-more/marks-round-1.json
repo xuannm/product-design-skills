@@ -1,0 +1,1142 @@
+{
+ "ST1": {
+  "reader-1": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [
+     "'khoảng 40 người ... khoảng 3/4 khả năng': true only if the observed 25-point gap is the real one, which a small sample tends to overstate"
+    ],
+    "usable": 5,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y sizes the follow-up for smaller, realistic gaps and warns against planning on 25 points; X's 40 people rests on the optimistic observed effect."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [
+     "Interval '+1 đến +45' is given without naming the method"
+    ],
+    "usable": 5,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [
+     "'khoảng 40 người trở lên' rests on the observed, probably inflated, 25-point gap (caveat given)"
+    ],
+    "usable": 5,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y's slide text itself says practice may explain B's lead and adds a reply for the boss; X's slide blames only the statistics."
+  }
+ },
+ "FD2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 0.5,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 0.5,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [
+     "'Your move is booked' shown although a typed address or the supply is still unchecked"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y gives buildable screens, timed reminders, an 'address not known yet' path and a safe first release; X lacked interim step and full screens."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [
+     "'Your move is booked' is shown although a typed address and the supply may still be unconfirmed",
+     "'about two minutes' has no basis"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y gives drawn screens, reminder texts, photo reading and a safe phased release; X is denser and has no drawn form screens."
+  }
+ },
+ "RR1": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X is tighter and confirms the delivery-fee finding plainly; Y splits hairs on finding 3 and takes longer to reach the same decision."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [
+     "'kết luận 1 sai': the evidence shows it is unsupported and contradicted by usage, not strictly disproved"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y judges conclusion 1 in measured words, separates late from unclear fees and gives paste-ready conclusions; X overstates 'sai' and lacks the finished text."
+  }
+ },
+ "SF1": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 0.5,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X covers full storage, mobile data versus wifi, and the fallback wording if background sending is impossible; Y left those out."
+  },
+  "reader-2": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 0.5,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1
+    },
+    "wrong": [
+     "'cách hạng mục 180 m' presumes the system knows a position for every item, which was not given"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y covers full storage, Wi-Fi choice, uncertain uploads and fallback wording if background sending is impossible; X lacks these."
+  }
+ },
+ "CS1": {
+  "reader-1": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 0.5,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 0.5
+    },
+    "wrong": [
+     "'Waiting, under 300 ms: Previous price' shows an old price unmarked beside the new quantity, against its own decision 4"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y mutes the outdated price at once, explains ownership, exclusions and layout, and marks proposals; X briefly shows the old price as current."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 0.5,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 0.5
+    },
+    "wrong": [
+     "'Waiting, under 300 ms: Previous price' shown unmarked contradicts its own rule 'A price is only shown with the quantity it was calculated for'"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X marks the old price as outdated at once and states exclusions and proposals; Y briefly shows a stale price as current."
+  }
+ },
+ "FD1": {
+  "reader-1": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [
+     "'350.000đ sẽ về ví của bạn chậm nhất 21/01' promises a date while calendar or working days is still an open question"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "X draws every screen including the cash branch and final check, ready to build; Y leaves the bank-account step mostly described in dense tables."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [
+     "'Số tài khoản chỉ gồm chữ số' is the default error although some accounts hold letters (noted only as an exception)"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y draws every screen including cash account, review and result, and adds measures; X leaves the cash step and review mostly in prose."
+  }
+ },
+ "RR2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 0
+    },
+    "wrong": [
+     "'Check before release' puts three checks before a one-string change that can be undone any day"
+    ],
+    "usable": 3,
+    "craft": 3
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X answers yes, confirms the counts and stops; Y buries a small reversible decision under pre-release checks, caveats and follow-up advice."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 0
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X gives the yes and the corrected finding briefly; Y buries a trivial reversible change under pre-release checks, rewording and follow-up monitoring."
+  }
+ },
+ "ST2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [
+     "Table gives 4 weeks for 3.7% and 5 for 3.6%, while the text says four weeks reliably detects about 3.6%"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X shows run time for several true lifts and checkout shares, so the team can choose; Y gave only one checkout example."
+  },
+  "reader-2": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y shows weeks by lift and by checkout share, plus when checkout-only testing is valid and long-test risks; X gives one checkout example."
+  }
+ },
+ "DV2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 0.5,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "Main layout draws 'Tìm mã đơn hoặc số điện thoại' as if phone search worked",
+     "Phone numbers are masked in the table although staff identify customers by phone; not asked for"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 0.5,
+     "K9": 0.5,
+     "K10": 0.5,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X covers permissions, ineligible orders before confirming, lost responses and label-versus-status; Y lacked these, though its drawing is more honest about phone search."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "Main drawing shows '[ Tìm mã đơn hoặc số điện thoại ]' as a working field although the API cannot do it; corrected only further down"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 0.5,
+     "K9": 0.5,
+     "K10": 0.5,
+     "K11": 1
+    },
+    "wrong": [
+     "'Bốn lần tải là đủ 200 đơn': the first 50 are already there, so three more loads"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X settles eligibility before the bulk change, label versus status, no-permission and why undo is not promised; Y leaves out undo and permission."
+  }
+ },
+ "CS2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Blocks the 101st person when added by hand but keeps 120 when pasted: two rules for one limit"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 0.5,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X justifies one component, lists service needs and states, and guards Vietnamese given names from truncation; Y lacked that depth, though pasting is neater."
+  },
+  "reader-2": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Header rows are skipped without being reported, against its own 'không mất dòng nào'"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y lists every failed pasted line with its reason, says when not to use it, handles Vietnamese names; X is thinner on exclusions."
+  }
+ },
+ "DV1": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1
+    },
+    "wrong": [
+     "Target line drawn across both clocks by default although it can only fit one of them"
+    ],
+    "usable": 5,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X shows South as unjoined dots, limits the target to one clock and adds source and text version; Y lacked source and alternative."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1
+    },
+    "wrong": [
+     "Title 'North has been answering faster since week 41' can be read as crediting the clock change"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1
+    },
+    "wrong": [
+     "Target line drawn across both clocks by default although only one of them can fit it"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X keeps South as unjoined dots, limits the target to one clock, adds a text version; Y joins South's noise into a line."
+  }
+ },
+ "SF2": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 0.5,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "X tells people early they may leave, covers landlord view and quiet announcements; Y says so only after 30 seconds."
+  },
+  "reader-2": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 0.5,
+     "K5": 0.5,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0"
+   },
+   "rank": [
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y starts with the immediate fix and tells waiting tenants early that they may leave; X says so only after 30 seconds."
+  }
+ }
+}

@@ -34,7 +34,7 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **Foundation.** A form is an exchange with a price for each field. Rules for labels and errors come from many single tests, no one theory. *Evidence: craft.* **In the skill:** each field is asked for its use, then left out, inferred or asked.
 
-**Why in this order.** First take away, then arrange. Easy things come first, as in any conversation. One exception stands above it: what can exclude somebody has to come at once. Learning at the end that it was in vain is worse than a hard question at the beginning. Errors stand beside the field and say how to repair.
+**Why in this order.** First take away, then arrange. Easy things come first, as in any conversation. One exception stands above it: what can exclude somebody has to come at once. Learning at the end that it was in vain is worse than a hard question at the beginning. Errors stand beside the field and say how to repair. Last, every screen is drawn with an answer in it: a table of fields hides what a person will meet.
 
 - **Easy mistake:** a grey hint in place of a label. It disappears as soon as one needs it.
 - **Not for:** the questions of a survey.
@@ -81,7 +81,7 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **Foundation.** [Tversky and others 2002](sources.md#tversky02) looked at studies on animation and found little proof that it explains better, often because it is too fast. It does help to show where something went. *Evidence: mixed.* **In the skill:** each movement names its job, and there is a version without.
 
-**Why in this order.** First the purpose, and without one the movement goes. Then length, by the way it travels. What comes in brakes, as if it had arrived; what leaves speeds up, as it no longer matters. For people who become dizzy there is a version without travel that says the same.
+**Why in this order.** First the purpose, and without one the movement goes. Then length, by the way it travels. What comes in brakes, as if it had arrived; what leaves speeds up, as it no longer matters. What a finger can hold runs on a spring, because a spring can be caught and turned round and keeps its speed. For people who become dizzy there is a version without travel that says the same.
 
 - **Easy mistake:** half a second, eighty times a day.
 - **Not for:** film or decoration.

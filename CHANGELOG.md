@@ -2,6 +2,13 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released
+
+- **Forms are drawn:** `xnm-form-design` now shows every screen people pass, filled in, before the table of fields, asks later what cannot be known yet, and says what could go live first. On new tasks it was preferred to the version before and to no skill ([result](evals/results/2027-01-01-forms-motion-and-four-more/README.md)).
+- **Motion with today's values:** `xnm-motion-design-spec` has springs with stiffness and damping ratio for Android, iOS and the web, the current curves of Material 3 (the ones it gave before are now called legacy there), what a finger can hold, causes when something "lags or jumps", and one movement written out whole. New check MTN-10.
+- **Places that disagreed:** a button that is at work keeps its look and takes no second press, also in `xnm-mobile-app-audit`; a button has a verb with its object where the verb alone leaves a doubt, no longer "at most two words"; the page on which a longer result is handed over adds nothing to it.
+- **Tried again:** five other skills that had been marked below "no skill" in December were preferred to it on new tasks as released, and stay as they are.
+
 ## 1.9.0 (2027-01-01)
 
 Business analysis proposes instead of leaving blanks, screens are chosen and not only made, and research, services, accessibility and AI agents go deeper, in the skills that are there. Same skills, same names.

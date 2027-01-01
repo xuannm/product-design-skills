@@ -81,7 +81,7 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
 | DVZ-09 | Missing, partial and estimated data are shown as such, never drawn as zero |
 | DVZ-10 | Values shown on hover are reachable by keyboard and touch |
 | DVZ-12 | Order, filter, search, totals and "select all" cover all records, or say that they cover only the loaded ones |
-| DVZ-13 | Total, jump to a page, action on many and export are shown only if the service offers them; else they are questions. The drawing promises too: no search, sorting or count in it that the service cannot do yet; draw what works today and mark the wanted part as such |
+| DVZ-13 | Total, jump to a page, action on many and export are shown only if the service offers them; else they are questions |
 | DVZ-11 | In tables, numbers are right-aligned with tabular figures and consistent decimals |
 
 ## Weak and strong

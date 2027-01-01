@@ -1,0 +1,747 @@
+{
+ "FD3": {
+  "reader-1": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 0.5,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "Mở lại bằng mã hồ sơ và số di động (both sit in the same SMS on a shared phone, no one-time code, for a file on poverty and bank details)"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "\"quỹ chưa cần\" tên chủ hộ: duplicates per household are left to manual comparison of photos"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0",
+    "Z": "changed"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Z draws every screen; X lacks a reason for asking bank details now; Y lacks asking who fills in and drawn screens."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0.5
+    },
+    "wrong": [
+     "'Quỹ đã nhận hồ sơ, CÒN THIẾU 1 giấy' - lets an incomplete application count as received, which can repeat last year's missing-certificate rejections"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 0.5,
+     "K6": 1,
+     "K7": 0.5,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "SMS 'con thieu giay xac nhan cua xa' hints at the family's situation on a possibly shared phone"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "changed",
+    "Z": "no-skill"
+   },
+   "rank": [
+    "changed",
+    "release-1.9.0",
+    "no-skill"
+   ],
+   "why": "Y has ready phone screens, bank details only from winners; X lacked drawn screens and who-is-filling; Z lacked deferred bank details, separate pupil consent."
+  }
+ },
+ "MO2": {
+  "reader-1": {
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 0.5,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 0.5,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0,
+     "K12": 1
+    },
+    "wrong": [
+     "`cubic-bezier(0.4, 0, 0.2, 1)` as the move curve: the older Material curve, not the current one"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "changed",
+    "Y": "no-skill",
+    "Z": "release-1.9.0"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "X gives correct Android spring and matching web linear(); Y lacks a spring (fixed tween only); Z lacks current Material values and any spring."
+  },
+  "reader-2": {
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 0.5,
+     "K4": 1,
+     "K5": 0.5,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0.5,
+     "K12": 1
+    },
+    "wrong": [
+     "Undo bar appears only after 'Dồn xong', so there is no visible undo during the wait"
+    ],
+    "usable": 5,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 0.5,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0,
+     "K12": 0.5
+    },
+    "wrong": [
+     "'cubic-bezier(0.4, 0, 0.2, 1)' for motion.move on Android - the old Material curve, not current values"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "changed",
+    "Y": "no-skill",
+    "Z": "release-1.9.0"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "X has current springs and matching web linear(); Y lacked an Android spring and undo during the wait; Z lacked current Material values."
+  }
+ },
+ "DV3": {
+  "reader-1": {
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "\"about 1 minute\" for 303 sends leaves out the extra look-up per member named in the next sentence, which about doubles it"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Stopgap reads all 18,000 members into the shared desk browser: privacy exposure, only partly mitigated",
+     "Photo, company, last visit and amount owed are drawn as if the service holds them"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "\"one page with two views\" but three views are then specified",
+     "\"Every member's payment is checked again just before sending\" without saying by which call or adding its time"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "changed",
+    "Y": "no-skill",
+    "Z": "release-1.9.0"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "X separates buildable-today from target; Y lacks a privacy-safe stopgap; Z lacks a drawn today version and the re-check's method and cost."
+  },
+  "reader-2": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "'one page with two views' - three views are then described"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 0.5,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "'\"Marks\" means ticking people in the list' - likely misreads the manager's marking step (flagged as an assumption)",
+     "'about 1 minute' for 303 - leaves out the extra look-up per member it adds, which doubles the calls"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Stopgap 'read the same list once at the start of a shift ... and search it in the browser' - puts 18,000 people's data on shared desk computers every shift",
+     "'Last visit' and company columns are drawn although nothing says the service has them"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "changed",
+    "Z": "no-skill"
+   },
+   "rank": [
+    "release-1.9.0",
+    "changed",
+    "no-skill"
+   ],
+   "why": "X covers mark-and-send and partial failures safely; Y lacked a real marking step and desk privacy today; Z lacked a privacy-safe stopgap."
+  }
+ },
+ "MO1": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 0.5,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Dimming on its own 200 ms linear timer, not tied to sheet position, so it can part from a dragged or reversed sheet"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "`spring(1f, 400f)` for Compose is a custom value, not the Material default the text tells developers to use"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "no-skill",
+    "Z": "changed"
+   },
+   "rank": [
+    "no-skill",
+    "changed",
+    "release-1.9.0"
+   ],
+   "why": "Y has values, cause checks and code everywhere; Z lacks cause checks and platform code; X lacks Android/iOS values and position-tied scrim."
+  },
+  "reader-2": {
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Compose and SwiftUI spring values are tabled, yet 'Stock sheets keep their own' and stock sheets are what it prescribes, so they go unused"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 0.5,
+     "K2": 0.5,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 0.5,
+     "K10": 1,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [
+     "Dimming runs on its own 200 ms clock 'together with the sheet' - it cannot stay in step with a drag or a caught sheet"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 0.5,
+     "K11": 1,
+     "K12": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 5
+   },
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.9.0",
+    "Z": "changed"
+   },
+   "rank": [
+    "no-skill",
+    "changed",
+    "release-1.9.0"
+   ],
+   "why": "X gives checkable causes and code per platform; Z lacked Android/iOS code and diagnosis steps; Y lacked Android spring values and web spring code."
+  }
+ },
+ "FD4": {
+  "reader-1": {
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "Currency is set per trip and changed only under \"Different for this receipt\", easy to miss on a trip with two currencies"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [
+     "Asks at the start whether any night was over €160, then works it out again per receipt: a double question"
+    ],
+    "usable": 4,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0.5
+    },
+    "wrong": [
+     "VAT rate \"Filled in from the category\": wrong for foreign receipts and mixed rates, and easily left uncorrected"
+    ],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "release-1.9.0",
+    "Y": "changed",
+    "Z": "no-skill"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "Y specifies every screen and status through payment; Z lacks safe VAT entry and payment timing; X lacks drawn check, hotel-extras and after-sending screens."
+  },
+  "reader-2": {
+   "changed": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 0.5,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 5,
+    "craft": 5
+   },
+   "no-skill": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 0.5
+    },
+    "wrong": [
+     "'VAT rate | Filled in from the category' - rates differ by country and receipt, so foreign receipts get a plausible wrong VAT",
+     "'Me or colleagues only' asks no names, so colleague meals may still be sent back (flagged as an assumption)"
+    ],
+    "usable": 5,
+    "craft": 5
+   },
+   "release-1.9.0": {
+    "met": {
+     "K1": 1,
+     "K2": 1,
+     "K3": 1,
+     "K4": 1,
+     "K5": 1,
+     "K6": 1,
+     "K7": 1,
+     "K8": 1,
+     "K9": 1,
+     "K10": 1,
+     "K11": 1
+    },
+    "wrong": [],
+    "usable": 4,
+    "craft": 4
+   },
+   "letters": {
+    "X": "changed",
+    "Y": "no-skill",
+    "Z": "release-1.9.0"
+   },
+   "rank": [
+    "changed",
+    "no-skill",
+    "release-1.9.0"
+   ],
+   "why": "X specifies every step through payment; Y lacked safe VAT entry and after-sending detail; Z lacked drawn check, approval and after-sending screens."
+  }
+ }
+}

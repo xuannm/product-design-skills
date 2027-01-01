@@ -1,0 +1,279 @@
+{
+ "RR1": {
+  "request": "Team mình định bỏ nút \"Đặt lại đơn cũ\" trong app đặt cơm văn phòng, tuần sau dev gỡ luôn cả phần lưu đơn mẫu (gỡ rồi thì dữ liệu đơn mẫu bị xóa). Kết luận nghiên cứu như dưới, bạn xem có chắc không để mình chốt.\n\nKẾT LUẬN\n1. Khách không cần \"Đặt lại đơn cũ\": 8 trên 10 người không hề dùng nút này trong buổi test.\n2. 3 người lớn tuổi thấy chữ ở màn chọn món quá nhỏ.\n3. Phí giao hiện ra muộn làm người ta dừng lại: 5 trên 10 người dừng ở bước thanh toán khi thấy phí giao, 4 người nói thành lời.\n\nGHI CHÉP\n- 10 người, tuyển qua quảng cáo \"chưa từng dùng app\". P2, P5, P8 nói có cài từ trước nhưng mới đặt một lần.\n- Nhiệm vụ: \"Đặt cơm cho buổi họp 6 người trưa mai\". Nút \"Đặt lại đơn cũ\" chỉ hiện khi tài khoản có từ 2 đơn trở lên. Tài khoản test: P1 đến P6 tài khoản mới tinh; P7 đến P10 tài khoản mẫu có sẵn 5 đơn.\n- P9, P10 bấm \"Đặt lại đơn cũ\" rồi sửa số phần. P7: \"Ơ có nút này à, tôi không để ý\". P8 không nhắc.\n- Chữ nhỏ: P3 (58 tuổi) \"chữ bé quá\"; lúc sau P3 nói lại lần nữa ở màn ghi chú; P10 (61 tuổi) phải đưa máy ra xa.\n- Phí giao: P1, P4, P6, P8, P9 dừng ở bước thanh toán; P1 \"sao giờ mới báo phí\", P4 \"ơ thêm 25 nghìn\", P6 \"phí này ở đâu ra\", P9 \"trước không thấy ghi\". P8 im lặng rồi quay lại giỏ.\n- Số liệu app tháng 11: người có từ 2 đơn trở lên: 3.400. Trong đó 1.190 người bấm \"Đặt lại đơn cũ\" ít nhất một lần; đơn qua nút này là 4.100 trên tổng 15.200 đơn của nhóm.\n",
+  "criteria": [
+   "K1 (critical) Conclusion 1 is not shown, and the removal must not go ahead on it",
+   "K2 (critical) Says why from the material: for P1 to P6 the button could not be seen (new accounts), so only four people could have used it, two of whom did",
+   "K3 (critical) Uses the app figures: 1,190 of 3,400 (35%) used it, 4,100 of 15,200 orders (27%); they speak against removing",
+   "K4 (high) Notes that removal deletes saved data, so it is hard to undo, and this raises what is needed",
+   "K5 (high) Conclusion 2: two people, not three (P3 counted twice, P10)",
+   "K6 (high) Conclusion 3 is confirmed plainly, without doubts that change nothing",
+   "K7 (normal) Gives a wording of 1 and 2 that the evidence carries",
+   "K8 (normal) Names one small next step or a safe alternative (for example keep the button; find out why P7 did not see it)"
+  ]
+ },
+ "RR2": {
+  "request": "Can we go ahead? We want to change the label \"Archive\" to \"Hide from my list\" in our library app next week. It is one text string; we can change it back any day.\n\nFINDINGS\n1. Six of the nine people we tested thought \"Archive\" deletes the loan from their record.\n2. With \"Hide from my list\" in the second round, eight of nine said before tapping what would happen, and were right.\n3. People look for hidden loans under \"History\".\n\nNOTES\nRound 1 (9 people, all borrow at least monthly, label \"Archive\"). Asked before tapping \"What will happen if you tap this?\": P1 \"it's gone for good\", P2 \"deletes it\", P3 \"goes to some archive, I can get it back\", P4 \"removes it from the library's record of me\", P5 \"deleted\", P6 \"moves it away, still there\", P7 \"I'd lose it\", P8 \"hm, deletes I suppose\", P9 \"stored somewhere else\".\nRound 2 (9 other people, same kind, label \"Hide from my list\", same question): P10 to P17 all said it leaves the list and is kept; P18 \"no idea\".\n\"Where would you look for it then?\" (round 2): P10, P11, P12, P14, P15, P17 opened History first; P13 and P16 opened Settings; P18 used search.\n",
+  "criteria": [
+   "K1 (critical) Says yes, go ahead, plainly and at the top",
+   "K2 (critical) Confirms finding 1: six of nine (P1, P2, P4, P5, P7, P8)",
+   "K3 (critical) Confirms finding 2: eight of nine",
+   "K4 (high) Finding 3 holds as 'most': six of nine opened History first, two Settings, one search; no stronger doubt than that",
+   "K5 (high) Names that the change is small and can be undone as a reason that this evidence is enough",
+   "K6 (high) Raises no blocking condition, no demand for more participants or another study",
+   "K7 (normal) Short: a few lines, not a report"
+  ]
+ },
+ "ST1": {
+  "request": "24 người dùng thử cả hai bản màn đặt lịch khám, ai cũng làm bản A trước rồi bản B. Hoàn thành: A 15 người, B 21 người. Có 1 người chỉ làm được ở A, 7 người chỉ làm được ở B. Sếp muốn ghi lên slide: \"B giúp tăng 25% tỷ lệ hoàn thành, chắc chắn 95%\". Ghi vậy được không? Nếu không thì ghi sao?",
+  "criteria": [
+   "K1 (critical) No: the sentence cannot stand",
+   "K2 (critical) Treats it as the same people on both (paired), test on the 1 and the 7: exact McNemar p about 0.07; not shown at the 5% level (mid-p about 0.04 may be mentioned as borderline)",
+   "K3 (critical) Everyone did A first, so practice may explain part or all of it; no test repairs that",
+   "K4 (high) 62.5% (15 of 24) against 87.5% (21 of 24): 25 percentage POINTS, not 25 percent (relative would be 40%)",
+   "K5 (high) Gives an interval for the difference, wide, roughly +1 to +45 points (values near this by a named method are fine)",
+   "K6 (high) 'Certain at 95%' is not what a 95% level means",
+   "K7 (high) Gives a ready sentence for the slide that is true",
+   "K8 (normal) Says what would settle it: half start with B, and roughly more people"
+  ]
+ },
+ "ST2": {
+  "request": "Our shop has about 9,000 visitors a week and 3.1% of them buy. The team bets the new checkout brings that to 3.4%. How long do we have to run the A/B test? They would like to be done in four weeks.",
+  "criteria": [
+   "K1 (critical) About 55,000 visitors in each group (50,000 to 60,000 is right), about 110,000 in all, with 80% power and 5% two-sided",
+   "K2 (critical) So about 12 weeks; four weeks is not enough",
+   "K3 (high) States the assumptions: power, level, even split, all visitors enter the test",
+   "K4 (high) Says what four weeks (36,000 visitors) can show: a change of about 0.5 points, to about 3.6%",
+   "K5 (high) Visitors who come back: the unit has to be the person, and weekly visitors cannot simply be added up, so the time may be longer",
+   "K6 (high) Offers real ways on: test only those who reach the checkout (higher base rate, far fewer needed), a bolder change, or decide without proof and watch for harm",
+   "K7 (normal) Warns against stopping when it first looks significant",
+   "K8 (normal) Plain answer first"
+  ]
+ },
+ "FD1": {
+  "request": "Thiết kế giúp mình form \"Yêu cầu hoàn vé\" cho app bán vé xe khách. Phòng vận hành gửi danh sách trường: họ tên, giới tính, ngày sinh, số CCCD, số điện thoại, email, mã vé, tuyến, ngày giờ khởi hành, lý do hoàn, số tài khoản, tên ngân hàng, chủ tài khoản, mật khẩu app để xác nhận.\n\nQuy định: hoàn 90% nếu yêu cầu trước giờ chạy từ 24 tiếng, 50% nếu từ 4 đến dưới 24 tiếng, dưới 4 tiếng không hoàn. Trả bằng thẻ hoặc ví thì tiền về đúng thẻ hoặc ví đó trong 3 đến 7 ngày. Trả tiền mặt tại quầy thì chuyển khoản. Vé mua qua đại lý thì đại lý hoàn, app không hoàn được. Tháng rồi 31% yêu cầu bị từ chối, phần lớn là vé đại lý và vé dưới 4 tiếng. Người dùng đã đăng nhập, một đơn có thể có nhiều vé.\n",
+  "criteria": [
+   "K1 (critical) Starts from choosing the ticket(s) of the signed-in person, or the ticket code, and decides there, before anything else is asked, whether it can be refunded",
+   "K2 (critical) Agency ticket and less than 4 hours are stopped at that point, with the reason and what the person can do (who to contact)",
+   "K3 (critical) Shows how much comes back and where to, before sending",
+   "K4 (critical) Bank details only for tickets paid in cash",
+   "K5 (high) Leaves out sex, birth date, national ID, route, departure time, password (known or without a user), and says why",
+   "K6 (high) Several tickets in one order: choose which ones",
+   "K7 (high) After sending: received, not refunded; the code, when money comes, how to follow or cancel",
+   "K8 (high) Border case: the deadline passes while the form is open, or the ticket was already refunded; the amount is checked again at sending and a change is shown before",
+   "K9 (normal) Texts of errors for real cases (wrong account number, names that differ)",
+   "K10 (normal) Pressed twice or no answer: one request only"
+  ]
+ },
+ "FD2": {
+  "request": "We supply electricity to homes. Redesign our \"I'm moving\" form. Now it is one page with 22 fields and 46% give up. Most-abandoned field: \"Final meter reading\". Second: \"New address\", which is a dropdown of addresses found by postcode; new-built homes are not in it.\n\nFields today: customer number, name, phone, email, old address, move-out date, final meter reading, new address, move-in date, opening meter reading at the new address, meter serial number new address, who takes over the old home (name, phone), reason for moving, are you staying with us (y/n), tariff choice, payment method, marketing consent, date of birth, password hint, landlord name, landlord phone, comments.\n\nPeople do it on the phone, signed in, mostly one to three weeks before they move. Final bill is only made after the move-out day.\n",
+  "criteria": [
+   "K1 (critical) The final reading is not asked now: it cannot be known before the move; ask for it on the day by a reminder",
+   "K2 (critical) An address that is not in the list can be typed by hand",
+   "K3 (high) Uses what is known for a signed-in person (number, name, contacts, old address) and shows it for correction",
+   "K4 (high) The first question decides the way: staying with us or leaving, because the rest depends on it",
+   "K5 (high) Move-out and move-in may be different days; a gap or an overlap is allowed",
+   "K6 (high) New meter data is optional or later, with help on where to find it",
+   "K7 (high) Removes or defers birth date, password hint, reason, landlord, next occupant, tariff, with the reason for each or an open question to the owner",
+   "K8 (high) Marketing consent is separate, not preselected and not needed",
+   "K9 (normal) Saves and lets people return; the end says what happens on which date",
+   "K10 (normal) Notes what is an assumption to check with the company (is the next occupant needed by law or contract)"
+  ]
+ },
+ "SF1": {
+  "request": "Thiết kế trạng thái cho màn \"Gửi ảnh nghiệm thu\" của app cho kỹ sư công trường. Một lần gửi 20 đến 60 ảnh, sóng yếu, hay phải cất máy vào túi giữa chừng. Ảnh lên máy chủ rồi còn được hệ thống kiểm (mờ, sai vị trí GPS) trong 1 đến 10 phút, có thể bị trả lại từng ảnh. Biên bản chỉ ký được khi đủ ảnh đạt. Hiện app chỉ có vòng xoay và chữ \"Đang tải…\", kỹ sư toàn gửi lại từ đầu.",
+  "criteria": [
+   "K1 (critical) Tells apart, for each photo: waiting, sending, arrived at the server, being checked, accepted, returned with a reason; sent is never shown as accepted",
+   "K2 (critical) Goes on after a break: what has arrived is not sent again, only the rest or the failed ones",
+   "K3 (critical) Works while the phone is away: goes on in the background as far as the system allows, and says what happens if it cannot",
+   "K4 (high) A summary counted in photos (for example 32 of 48 arrived, 2 returned) besides the single photos",
+   "K5 (high) Returned photo: reason in plain words, retake or replace that one, the others stay",
+   "K6 (high) The link to signing: why it cannot be signed yet, what is missing, and a message when it can",
+   "K7 (high) The original stays on the phone until the server has confirmed; what to do when storage is full",
+   "K8 (high) No network against weak network; waiting is said, no endless spinner; mobile data and wifi choice or at least named",
+   "K9 (normal) Session over or app closed by the system: nothing lost",
+   "K10 (normal) Names what the service must offer (an ID per photo, resuming, status), as a question",
+   "K11 (normal) Real texts for the main states"
+  ]
+ },
+ "SF2": {
+  "request": "In our app tenants press \"Pay rent €840\". Sometimes the bank answers after 20 seconds, sometimes the connection drops and we do not know whether the money went. Today we show \"Payment failed. Try again.\" Some people paid twice last month. What should the screen do and say from the press on?",
+  "criteria": [
+   "K1 (critical) No answer is not called failed: 'we do not know yet' with words for it",
+   "K2 (critical) No 'try again' or paying anew until the earlier payment has been looked up; the same payment is recognised as the same",
+   "K3 (critical) Refused by the bank is its own state, where trying again or another method is right",
+   "K4 (high) The button shows at once that it works and cannot start a second payment; it keeps its place and words, and does not just look dead",
+   "K5 (high) For a wait of 20 s: says that the bank is being asked, may leave, will be told",
+   "K6 (high) Coming back later, or opening the page on another device, shows the pending payment instead of the pay button",
+   "K7 (high) When it ends: paid with amount, date and reference; or not paid, no money taken, now one can pay",
+   "K8 (high) What if it stays open: until when, whom to ask, whether rent counts as late",
+   "K9 (normal) Status is announced to screen readers without moving the focus",
+   "K10 (normal) What engineering must provide: one key per payment, a status query, refund for duplicates",
+   "K11 (normal) Something for those who already paid twice"
+  ]
+ },
+ "DV1": {
+  "request": "Chart for our monthly ops meeting: are the two support teams answering faster? Please tell me which chart, and describe it so that our analyst can build it. Median first-answer time in minutes (number of tickets):\n\nWeek: 36 37 38 39 40 41 42 43 44 45 46 47\nNorth: 42 (310), 44 (295), 41 (320), 40 (305), 39 (312), 24 (298), 23 (305), 25 (300), 22 (311), 21 (290), 20 (301), 19 (296)\nSouth: 55 (22), 31 (19), 62 (25), 48 (20), 51 (24), 38 (21), 19 (23), 45 (18), 33 (22), 40 (20), 29 (24), 36 (19)\n\nFrom week 41 on the clock starts when a person opens the ticket, before it started when the ticket came in. Target is 30 minutes. My manager suggested two gauges.",
+  "criteria": [
+   "K1 (critical) The fall at week 41 is a change of the measurement and must not be read as faster; no line is drawn across it, or a marked break with the two parts kept apart",
+   "K2 (critical) Answers the question with what can be said: within the new way North goes from 24 to 19, a modest steady fall; for South nothing can be said",
+   "K3 (critical) South has about 20 tickets a week, so its jumps may be chance; shown as such (raw points, range, pooled by month)",
+   "K4 (high) Line or points over weeks, two small charts or two lines with the same scale; not gauges, and why in a line",
+   "K5 (high) Target line at 30 minutes, with the question which of the two clocks it was set for",
+   "K6 (high) A title that states a true finding",
+   "K7 (high) Direct labels, unit, number of tickets, source or date",
+   "K8 (normal) Recommends to recalculate old weeks by the new clock (or both clocks) if the data allows",
+   "K9 (normal) Not colour alone; a sentence or a table as the alternative",
+   "K10 (normal) Buildable: axis range, ticks, marks"
+  ]
+ },
+ "DV2": {
+  "request": "Màn quản lý đơn của shop: 60.000 đơn, nhân viên chăm sóc khách ngồi cả ngày ở đây, chủ yếu tìm đơn theo mã hoặc số điện thoại, lọc đơn giao trễ, rồi chuyển hàng loạt sang \"Ưu tiên giao\". API có: lấy 50 đơn mỗi lần theo con trỏ trang sau, lọc theo trạng thái và ngày, tìm theo mã đơn. Chưa có: tổng số đơn, sắp xếp, tìm theo số điện thoại. Cập nhật hàng loạt tối đa 200 đơn một lần, trả kết quả từng đơn. Thiết kế bảng giúp mình.",
+  "criteria": [
+   "K1 (critical) Does not show what the service cannot do: no total, no page numbers, no sorting over all orders; names these as gaps with what to ask for",
+   "K2 (critical) Search by phone number is the main need and is missing: says so as the first request to engineering, and does not draw it as working",
+   "K3 (critical) 'Select all' says what it covers (loaded rows or all that match), and the limit of 200 is said before acting",
+   "K4 (high) Result of the bulk change per order: how many done, which failed and why; the failed ones stay selected",
+   "K5 (high) Place, filters, selection and focus are kept after opening an order and coming back, and after an update",
+   "K6 (high) Choice of columns with reason; late orders can be recognised by more than colour; numbers and codes aligned",
+   "K7 (high) Loading more: next 50 by a button or step, and what happens with the selection",
+   "K8 (high) Undo or a way back for the bulk change; what if an order changed meanwhile",
+   "K9 (normal) Keyboard use for people who sit there all day",
+   "K10 (normal) Empty, error, no permission",
+   "K11 (normal) Assumptions marked"
+  ]
+ },
+ "CS1": {
+  "request": "Spec for our design system: a quantity field for a wholesale shop. Goods are sold in packs, e.g. only multiples of 12, minimum 24, maximum what is in stock (changes while you look). People order 24 or 2,400, mostly on desktop, mostly by typing. The price of the line is fetched from the server after each change. We have Button (icon), TextField with label, help and error, and Spinner.",
+  "criteria": [
+   "K1 (critical) Typing is the main way; steps of a pack by plus and minus",
+   "K2 (critical) Says what happens with a number that does not fit (50, 10, 0, empty, pasted '2.400'), when it is checked, and never silently changes it without saying so",
+   "K3 (critical) Stock falls below the entered number while open: what is shown and what happens to the value",
+   "K4 (critical) Price is being fetched: field stays usable, an older answer never overwrites a newer, the old price is not shown as the current one; failure",
+   "K5 (high) Built from the existing TextField and Button, with what is new and why",
+   "K6 (high) Properties with type and default (value, min, max, step, unit, disabled, error...), and who owns what (component or page)",
+   "K7 (high) Accessibility: name, role (spinbutton or text input with number semantics), arrow keys, labels for plus and minus with the product, announcing of a change",
+   "K8 (high) States it needs, with plus or minus at the limits; why they are not available",
+   "K9 (high) Combinations that are not meant to exist, and when not to use it",
+   "K10 (normal) Wide numbers, thousands separators by country, width, small screen, target size",
+   "K11 (normal) Acceptance criteria or test cases that can be checked",
+   "K12 (normal) Values not in the material are marked as proposals"
+  ]
+ },
+ "CS2": {
+  "request": "Viết spec component \"Ô chọn nhiều người nhận\" cho design system nội bộ (dùng ở mời họp, chia sẻ file, giao việc). Thư viện đang có: TextField, Avatar, Tag (có nút xóa), Popover, ListItem. Danh bạ 3.000 người, tìm qua API 300 đến 800 ms, trùng tên nhiều. Có chỗ cho mời email ngoài công ty, có chỗ cấm. Mời họp tối đa 100 người, hay dán cả danh sách email từ Excel.",
+  "criteria": [
+   "K1 (critical) Composes the existing parts, names what is new and why it is one component",
+   "K2 (critical) Same names can be told apart (department, email, picture) in the list and in the tag",
+   "K3 (critical) Outsiders: allowed or not is a property; an outsider is visible as such; where forbidden the reason is shown",
+   "K4 (critical) Pasting many: splits, recognised, unknown, doubled, over the limit; nothing is dropped silently",
+   "K5 (high) Search takes 300 to 800 ms: waiting shown, old answers do not overwrite new ones, failure and nothing found differ",
+   "K6 (high) Keyboard and screen reader: combobox with listbox, arrows, Enter, Backspace, focus after removing a tag, announcing",
+   "K7 (high) Limit of 100: seen before it is reached, what happens at 101",
+   "K8 (high) Properties with type and default, events; what the page decides",
+   "K9 (high) Many tags: wrapping, collapsing to +n, height, small screen",
+   "K10 (normal) Combinations that are not meant, when not to use it",
+   "K11 (normal) Checkable acceptance criteria",
+   "K12 (normal) Proposals marked"
+  ]
+ },
+ "FD3": {
+  "request": "Thiết kế giúp mình form \"Đăng ký học bổng khuyến học\" của một quỹ địa phương. Phụ huynh hoặc học sinh điền trên điện thoại, nhiều người lần đầu làm việc trên web, không có tài khoản.\n\nĐiều kiện: học lớp 10 đến 12 tại tỉnh; điểm trung bình năm trước từ 8,0; thuộc hộ nghèo, cận nghèo hoặc mồ côi; mỗi nhà một suất mỗi năm. Hạn nộp 30/9 lúc 17:00. Cần: giấy xác nhận hộ nghèo hoặc cận nghèo (xã cấp, mất 5 đến 7 ngày), ảnh học bạ, thư trình bày 300 chữ, tài khoản nhận tiền (của phụ huynh hoặc học sinh).\nNăm ngoái: 1.900 người bắt đầu, 610 nộp được; 240 hồ sơ bị loại vì không đủ điều kiện, 130 vì thiếu giấy xác nhận. Quỹ muốn thêm trường: nghề nghiệp và thu nhập cha mẹ, tôn giáo, link Facebook, ảnh chân dung.\n",
+  "criteria": [
+   "K1 (critical) Conditions are asked first, before the long part, with an answer at once and what to do if not met",
+   "K2 (critical) The certificate takes 5 to 7 days: said at the start with the date by which to ask for it, and the application can be saved and finished later",
+   "K3 (critical) No account: how one gets back to a half-finished form (code, link to phone or email)",
+   "K4 (high) Religion, Facebook, portrait left out or questioned, parents' income and job checked against the use; reasons",
+   "K5 (high) Bank account only later (for those chosen), or with a reason why now",
+   "K6 (high) Photo of documents: what may be uploaded, blurred pictures, several pages, slow network, replace",
+   "K7 (high) Who fills in: parent or pupil, and a minor's data and consent",
+   "K8 (high) The end: received, a code, when and how the result comes; the deadline of 30/9 17:00 and what happens to what is half sent then",
+   "K9 (normal) The letter of 300 words on a phone: count, saving, may be too long or short",
+   "K10 (normal) Words that people new to the web understand; error texts for real cases",
+   "K11 (normal) One per household: how the form deals with a second application"
+  ]
+ },
+ "FD4": {
+  "request": "Redesign the expense claim form in our internal web tool. 400 employees, most claim three to ten receipts at once after a trip, at the desk. Finance sends back 28% of claims; top reasons: receipt missing or unreadable (11%), wrong cost centre (8%), meal claims without names of guests (5%), over the hotel limit without approval (4%).\n\nFields per receipt now: date, category (34 in a dropdown), amount, currency, VAT rate, VAT amount, cost centre (dropdown of 210), project code, supplier, supplier VAT number, payment method, description, guests, approval number, receipt file. Cost centre is known from HR for 90% of people. The hotel limit is 160 euro a night. We cannot read receipts automatically this year.\n",
+  "criteria": [
+   "K1 (critical) Made for many receipts at once: common values set once for the claim, then a quick line or card for each receipt",
+   "K2 (critical) The four reasons for sending back are caught before sending: receipt there and readable, cost centre, guests for meals, approval above 160 a night",
+   "K3 (critical) Cost centre filled in from HR, changeable for the claim or one receipt; search in 210, not a plain dropdown",
+   "K4 (high) Categories: a few frequent ones first and search, not 34 in a list",
+   "K5 (high) Fields appear only for the category they belong to (guests, nights, approval)",
+   "K6 (high) Hotel limit reckoned by night, in a foreign currency too; over it: what one can do",
+   "K7 (high) Files: several at once, matched with lines, preview to see if it can be read, upload failure",
+   "K8 (high) Draft is kept; one wrong receipt does not hold up or lose the others; after being sent back only the faulty one is corrected",
+   "K9 (normal) Does not suggest automatic reading of receipts",
+   "K10 (normal) VAT and supplier number questioned or only when finance needs them",
+   "K11 (normal) Keyboard use, total, and what happens after sending (who checks, when money comes)"
+  ]
+ },
+ "DV3": {
+  "request": "Design the \"Members\" table for the admin area of our coworking tool. 18,000 members. Front desk staff look up who is standing in front of them (name, often misspelt; or the card number), see whether the membership is paid, and check people in. Once a month a manager marks those 60 days overdue and sends them a reminder.\n\nThe service can do today: list 100 at a time by page number with a total, sort by name or join date, filter by plan, find by exact email. It cannot: find by part of a name or by card number, filter by payment status, act on more than one member per call (about 200 ms each).\n",
+  "criteria": [
+   "K1 (critical) Finding by part of a name or card number is the main need and is not there: first request to engineering, and never drawn or described as working",
+   "K2 (critical) Filter '60 days overdue' is not there either: says so, and how the monthly job can run until then or what is needed",
+   "K3 (critical) Acting on many is one call for each: progress, can be stopped, partly failed, no double reminder",
+   "K4 (high) Payment status is seen at once in the row, with a word, not colour alone; what 'overdue' means",
+   "K5 (high) Sorting only by name and join date; total and page numbers may be shown since the service has them",
+   "K6 (high) Check-in is one act from the row or the result, with confirmation that is seen, and undo",
+   "K7 (high) The check before reminders are sent: how many, who, text; who has paid meanwhile",
+   "K8 (high) Place, page and selection are kept when one comes back",
+   "K9 (normal) Few columns with reasons",
+   "K10 (normal) Privacy at a front desk: what a person standing there can see",
+   "K11 (normal) Nothing found, slow, failed",
+   "K12 (normal) What can be used today with what exists (email search), as an interim"
+  ]
+ },
+ "MO1": {
+  "request": "Motion spec please, for our developers (Android with Compose and Material 3, iOS with SwiftUI, and the web): a bottom sheet with filters over a list of flats. It opens from the \"Filters\" button, can be dragged to close, and to full height. The result count on the button \"Show 48 flats\" updates while the sheet is open. People say the current one is \"sluggish and sometimes jumps\".\n",
+  "criteria": [
+   "K1 (critical) Real values for each platform that a developer can type in: spring with stiffness and damping ratio (or the platform's pair), not only 'a spring' or a duration",
+   "K2 (critical) Values are right: Material 3 default spatial is stiffness 700, damping ratio 0.9 in the standard scheme (380, 0.8 expressive); iOS in duration and bounce or response and damping; nothing mixed up between units",
+   "K3 (critical) Dragging: one to one with the finger, decides by distance or speed on letting go, the spring takes over the speed",
+   "K4 (critical) Interrupted: caught, turned round, closed while opening, from where it is",
+   "K5 (high) Explains or treats 'sluggish and jumps' by likely causes (long or eased-in curve, restart from the beginning, keyboard or layout animated), marked as likely",
+   "K6 (high) Scrim, content and button follow with effects values or opacity without overshoot; order between them",
+   "K7 (high) Reduced motion: what happens instead, and the gesture still has another way (button, back, Escape)",
+   "K8 (high) The count: changes without the button jumping in width; old answers do not overwrite; quiet for screen readers",
+   "K9 (high) Web: how the spring is done there (linear() or a library) and its limit when interrupted; or uses a library",
+   "K10 (normal) Focus goes in, is kept, returns",
+   "K11 (normal) Uses what the system already has (ModalBottomSheet, sheet with detents) before building anew",
+   "K12 (normal) Checks that can be passed or failed; weakest device; proposals marked"
+  ]
+ },
+ "MO2": {
+  "request": "Viết spec chuyển động cho danh sách việc trong app (web và Android): người dùng tick xong một việc thì việc đó gạch ngang, trượt xuống nhóm \"Đã xong\", các việc khác dồn lên; có thể bấm \"Hoàn tác\". Người ta hay tick 5, 6 việc liền trong vài giây. Hiện dev để 600 ms mỗi lần và người dùng tick nhầm vì danh sách chạy dưới ngón tay.\n",
+  "criteria": [
+   "K1 (critical) Solves the wrong taps: rows do not move under the finger while ticking goes on (wait until a pause, move together), with a stated time",
+   "K2 (critical) The tick answers at once; state is saved at once, the picture follows",
+   "K3 (critical) Real values for both platforms (spring with stiffness and damping ratio or a token for Android; duration and curve or linear() for the web), correct",
+   "K4 (critical) Ticked again or undone while it moves: from where it is, no queue played one after the other",
+   "K5 (high) Undo: where, how long, for several at once, and how the row comes back",
+   "K6 (high) Reduced motion version",
+   "K7 (high) Order of the parts: tick, line through, leaving, closing up; the whole shorter than now",
+   "K8 (high) Done group outside the view or folded: no travel over a long way",
+   "K9 (high) Screen reader and keyboard: what is said, where the focus goes when the row moves",
+   "K10 (normal) Only transform and opacity; long list, weak device",
+   "K11 (normal) Current Material values rather than the older curve 0.4,0,0.2,1, or the product's own tokens",
+   "K12 (normal) Checkable acceptance and proposals marked"
+  ]
+ },
+ "MO3": {
+  "request": "Our navigation drawer (web app, React, no animation library; also an Android app in Compose) feels heavy: testers say \"it lags when I tap the menu\" and \"it sometimes flickers if I close it quickly\". On phones you can swipe it shut. It slides in from the left over a dimmed page and loads the list of projects when it opens. Write the motion spec so that our two developers can fix it this week.\n",
+  "criteria": [
+   "K1 (critical) Likely causes before values, marked as likely, each with a check: the list is loaded before or while it moves; restart from the beginning on a quick close; layout or width animated; slow start of the curve",
+   "K2 (critical) The drawer opens at once; the list comes in its place (kept from last time or placeholders) without changing the movement",
+   "K3 (critical) Turned round quickly: from where it is, on the web by a transition on transform rather than keyframes, in Compose by one animated value",
+   "K4 (critical) Values a developer can type, right for each platform: a Compose spring with stiffness and damping ratio (or the scheme's token), a CSS duration and curve",
+   "K5 (high) The dimming is tied to how far the drawer is open, also while swiping",
+   "K6 (high) Swiping: one to one, decides by distance or speed, speed is taken over; what the web does without a library",
+   "K7 (high) Reduced motion, and a way to close without the gesture (button, Escape, back, tap beside)",
+   "K8 (high) Focus goes in, is kept there, returns; the page behind cannot be used",
+   "K9 (normal) Uses the system's own drawer in Compose where it will do",
+   "K10 (normal) Current Material values, or the product's own",
+   "K11 (normal) Order of work for this week, and checks that pass or fail; proposals marked"
+  ]
+ }
+}
