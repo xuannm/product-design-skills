@@ -34,6 +34,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - Finding usability problems is qualitative: a handful of participants per round and several rounds; no percentages reported. This is the qualitative mode of `xnm-usability-test-plan`; its quantitative mode is the one that uses this skill.
    - Estimating a metric: choose the margin of error you can live with; smaller margins need many more people (halving the margin takes about four times the sample).
    - Comparing two versions: the sample depends on the baseline, the smallest difference worth detecting, the significance level and the power; state all four.
+   - **A plan that somebody pays for or signs:** the section below.
 3. **Describe with intervals.** Always give a confidence interval with an estimate.
    | Metric | Estimate | Interval |
    |---|---|---|
@@ -66,6 +67,16 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    Look at the values first: how many were invited, answered and counted (the three add up with those left out), missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
 6. **Judge it.** "Is it as good as before?", a difference between groups, missing answers, several rows for each person, many comparisons, adjusting for other causes, "nobody had the problem": `references/judging-results.md`. **Does the formula carry here?** Few people or events, shares near 0 or 100%, long tails such as money, weights, whole groups, a number planned by a short formula: `references/limits-of-formulas.md`.
 7. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
+
+## A plan that somebody pays for or signs
+One page for the person who decides; the workings after it, not before.
+
+- **One recommendation,** and at most one alternative, with what the alternative cannot show.
+- **The sum in one line that can be followed:** usable needed, divided by the share that is usable, by the share that comes, by the share that answers the invitation, then the money with everything paid also for those who do not finish. Say where each factor comes from. Add a reserve, a ceiling in money, and what happens when fewer come than hoped; check it against the people there are. Somebody who gives up is a result, not an unusable session.
+- **What the draft on the table would have achieved,** as a figure: its chance of showing the difference that matters.
+- **One risk level** in the size, the table and the rule (one-sided 5% and a 95% interval do not go together).
+- **Try the decision rule before advising it:** it has a row for every result (better, worse, not decided), and by calculation or simulation the chance of each row if the true difference is none, the smallest that matters, and the one hoped for. A rule that even the hoped-for difference seldom meets is changed, not explained.
+- **Words that change the sum** are settled at the top: points or per cent of the old value, per person or per use, what counts as success.
 
 ## Rules
 | Code | Rule |
