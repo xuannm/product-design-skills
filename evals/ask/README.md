@@ -204,3 +204,5 @@ The script prints them after the older measures, for the requests that have the 
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5
+
+24 requests in [requests-first-twelve.json](requests-first-twelve.json) (`FT`) for the twelve skills that had none: two for each, one plain and one that does not name what it wants. Run on 2 January 2027 as a choice only: a list of skills and the message, no work done, four sessions. With all descriptions 24 of 24, twice; with the twelve skills standing in the list by name alone, as when the list is cut for length, 24 of 24, twice. The writer had read the descriptions. Whether one of these skills is taken where it does not belong was not tested.

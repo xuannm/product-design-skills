@@ -1,0 +1,409 @@
+{
+ "about": "Do requests reach the twelve skills that had none until 2 January 2027? Two for each: one that is plain, one that does not say what it wants by name. Outcomes were written on 2 January 2027 before the run, by a session that had read the descriptions, so they may be easier than what people type. They do not test whether one of these skills is taken where it does not belong. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "FT01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-diary-study"
+   ],
+   "request": "We want to see how people really use the meal planner at home over three weeks, and what makes them drop it. We cannot sit in their kitchens."
+  },
+  {
+   "id": "FT02",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-diary-study"
+   ],
+   "request": "Mua xe máy điện thường mất cả tháng mới quyết. Mình muốn biết trong tháng đó họ nghĩ gì, xem gì, hỏi ai, ngay lúc nó xảy ra chứ không phải nhớ lại. Làm sao đây?"
+  },
+  {
+   "id": "FT03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-roadmap"
+   ],
+   "request": "Sếp muốn thấy nhóm UX làm gì trong 3 quý tới và vì sao theo thứ tự đó. Giúp mình dựng bản để họp với các phòng khác.",
+   "attached": "danh_sach_viec.xlsx"
+  },
+  {
+   "id": "FT04",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-roadmap"
+   ],
+   "request": "Is this any good? Sales reads it as a list of promises and keeps asking why the search redesign is not in March.",
+   "attached": "ux_plan_2027.png: themes in columns now, next, later"
+  },
+  {
+   "id": "FT05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-thinking-plan"
+   ],
+   "request": "New project, eight weeks, a team that never worked with users before. Lay out the phases from understanding people to testing, with what we do in each."
+  },
+  {
+   "id": "FT06",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-thinking-plan"
+   ],
+   "request": "Dự án chạy 4 tháng rồi mà cứ vẽ đi vẽ lại, không ai chịu chốt. Mình nghi là tụi mình bỏ qua bước nào đó từ đầu. Xem giúp với.",
+   "attached": "nhat_ky_du_an.docx"
+  },
+  {
+   "id": "FT07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-workshop-plan"
+   ],
+   "request": "Thứ năm mình có 3 tiếng với 9 người từ bán hàng, kỹ thuật và chăm sóc khách. Cuối buổi phải chốt được quy trình đăng ký mới. Lên kịch bản buổi đó giúp mình."
+  },
+  {
+   "id": "FT08",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-workshop-plan"
+   ],
+   "request": "Last time two people talked and seven looked at their phones. I have the same nine people for a half day on Tuesday and we must leave with one agreed list of problems. What do we do when?"
+  },
+  {
+   "id": "FT09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-nonfunctional-requirements"
+   ],
+   "request": "The brief says the booking page must be fast, secure and always available. Turn that into something we can test before we sign.",
+   "attached": "brief.docx"
+  },
+  {
+   "id": "FT10",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-nonfunctional-requirements"
+   ],
+   "request": "Khách ghi \"hệ thống phải mượt, chịu được đông người, lỡ sập thì lên lại nhanh\". Bên làm phần mềm hỏi lại là bao nhiêu. Mình trả lời sao?"
+  },
+  {
+   "id": "FT11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-sequence-model"
+   ],
+   "request": "Show step by step what goes back and forth between the app, our server and the bank when somebody pays, including what happens when the bank does not answer."
+  },
+  {
+   "id": "FT12",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-sequence-model"
+   ],
+   "request": "Khách quét mã mở khoá xe đạp, app báo mở rồi mà khoá không mở. Dev app nói tại server, server nói tại khoá. Vẽ giúp mình ai gọi ai, lúc nào, để tìm chỗ hở.",
+   "attached": "mo_ta_tich_hop.md"
+  },
+  {
+   "id": "FT13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-native-prototype"
+   ],
+   "request": "Build this prototype as a real Android app with fake data so that we can test it on our Pixel phones with the system keyboard and the back gesture.",
+   "attached": "prototype.html and the agreed flow"
+  },
+  {
+   "id": "FT14",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-native-prototype"
+   ],
+   "request": "Tuần sau cho người khiếm thị thử bằng VoiceOver. Bản html hiện tại đọc lên khác hẳn app thật, mình cần bản thử giống app iPhone thật hơn.",
+   "attached": "prototype.html"
+  },
+  {
+   "id": "FT15",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-email-review"
+   ],
+   "also": [
+    "xnm-conversion-review"
+   ],
+   "request": "Xem giúp loạt email chào mừng người mới của bên mình, sao ít người bấm quá.",
+   "attached": "4 tệp html"
+  },
+  {
+   "id": "FT16",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-email-review"
+   ],
+   "request": "People keep calling us to ask whether their order went through, although they all get this. What is wrong with it?",
+   "attached": "order_confirmation.eml"
+  },
+  {
+   "id": "FT17",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-intranet-review"
+   ],
+   "request": "Our staff portal is being moved to a new platform next year. Look at the current one and say what has to be fixed first.",
+   "attached": "screens and the page list"
+  },
+  {
+   "id": "FT18",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-intranet-review"
+   ],
+   "request": "Nhân viên toàn nhắn hỏi phòng nhân sự mẫu nghỉ phép ở đâu, trong khi trang nội bộ có sẵn. Xem giúp trang này sai chỗ nào.",
+   "attached": "anh_trang_noi_bo.png"
+  },
+  {
+   "id": "FT19",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-summary"
+   ],
+   "request": "I now have the accessibility report, the heuristic review and the copy review of the same checkout. Make one list out of them, without doubles, and say what comes first.",
+   "attached": "three reports"
+  },
+  {
+   "id": "FT20",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-summary"
+   ],
+   "request": "Có 3 phương án cho trang chủ, nhóm cãi nhau cả tuần. Chọn cái nào và mất gì nếu chọn nó?",
+   "attached": "3 ảnh phương án"
+  },
+  {
+   "id": "FT21",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-rtl-ltr-bidi-review"
+   ],
+   "request": "We ship the Arabic version on Monday. Check whether these screens are mirrored correctly, also the phone numbers and the arrows.",
+   "attached": "6 screens in Arabic"
+  },
+  {
+   "id": "FT22",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-rtl-ltr-bidi-review"
+   ],
+   "request": "Bản tiếng Do Thái nhìn cứ sai sai: giá tiền với dấu ngoặc nhảy lung tung, thanh tiến trình chạy ngược. Xem giúp mình.",
+   "attached": "4 ảnh màn hình"
+  },
+  {
+   "id": "FT23",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-young-users-review"
+   ],
+   "request": "App học toán cho bé 7 đến 9 tuổi. Xem giúp các màn này có hợp với tụi nhỏ không.",
+   "attached": "5 màn hình"
+  },
+  {
+   "id": "FT24",
+   "set": "development",
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-young-users-review"
+   ],
+   "request": "We built this for adults, but support says half of the questions now come from 13-year-olds. What in the design has to change for them?",
+   "attached": "profile, chat and shop screens"
+  }
+ ]
+}
