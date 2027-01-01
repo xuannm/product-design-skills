@@ -105,7 +105,7 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | Fix | "Make it accessible." | "Add a visible label above each field and move the hint below it." |
 
 ## More, when it applies
-- Asked for notes or annotations for developers, or AX-25 or AX-26 fails: `references/notes-for-developers.md`.
+- Asked for notes or annotations for developers, which pattern a complex part follows (combobox, menu, grid, tabs, dialog), where the focus goes, or how to try a screen reader; or AX-07, AX-25 or AX-26 fails: `references/notes-for-developers.md`.
 - `xnm-web-audit` or `xnm-mobile-app-audit` runs on the same screens: `references/channel-audits.md`. A problem is reported once, under its `AX` code.
 
 ## What a design review cannot settle
