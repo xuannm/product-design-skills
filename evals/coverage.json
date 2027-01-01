@@ -1308,8 +1308,17 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "3 cases (0 held-out, 3 other): better 2, level 1, worse 0; explicit against native",
-  "tried_again": [],
-  "last_evaluation": "2026-12-27"
+  "tried_again": [
+   {
+    "date": "2027-01-02",
+    "version": "release-1.11.0",
+    "against": "no-skill",
+    "tasks": 6,
+    "preferred": 13,
+    "of": 24
+   }
+  ],
+  "last_evaluation": "2027-01-02"
  },
  "xnm-ai-experience-review": {
   "plugin": "review",

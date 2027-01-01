@@ -1,0 +1,1067 @@
+{
+ "AC1": {
+  "answer-1-reader-1": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "If Enter is pressed inside the postcode field, focus is already there and the error may not be announced",
+     "The global label rule with display block can affect other labels on the page"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "Moving the focus to the wrong field is left to the developer as one line outside the function",
+     "If Enter is pressed inside the postcode field, the error may not be announced"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Y gives small pieces in order with time and a check for each, and has lost focus after removal and accidental payment by Enter tested before release. X has one complete block with the focus built in, but puts the focus after removal off to later."
+  },
+  "answer-1-reader-2": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "the error function covers only the postcode, not e-mail errors"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X gives an ordered list with time, replacement code and a check for each repair, and an error function for both fields. Y is quicker to paste as one block but has no check per repair and handles only the postcode error."
+  },
+  "answer-2-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "Setting role alert just before the text is not announced reliably everywhere"
+    ],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "Code block is fixed in the error state and has no script to set or clear the error",
+     "Adds name and required attributes, which changes submission and validation (only required is pointed out)"
+    ],
+    "usable": 3
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X gives a function that sets and clears the postcode error and moves the focus, with a check after each repair. Y shows only the error state in HTML, so the developer must still write the part that matters most before tomorrow."
+  },
+  "answer-2-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "the code to paste shows the postcode error permanently and has no script to set or clear it",
+     "adds required to both fields, which changes the form behaviour"
+    ],
+    "usable": 3
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Y supplies a working function that sets and clears the postcode error and moves the focus, with a check after each repair. X gives only the static error state and leaves the script to be written the day before launch."
+  }
+ },
+ "AC2": {
+  "answer-1-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X says what the description leaves open and what needs a running build, notices the misleading word for today after a date change, and names the decision about holding the slot. Y has a handy note to paste into Figma but only lists later tests."
+  },
+  "answer-1-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Y says outright what cannot be judged from the description and asks whether the hold is needed at this step at all, which could remove the worst fault. X has a handy note to paste into Figma but only lists later tests."
+  },
+  "answer-2-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "Lists free versus full hours as a 1.4.1 failure although the text colour of free hours is not given"
+    ],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X also covers the missing border of free hours, the states absent from the description, the message when no hour is chosen and the decision about holding a slot. Y is tidier and free of the doubtful 1.4.1 finding, but gives the designer less to complete the screen."
+  },
+  "answer-2-reader-2": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "lists full versus free slots as a definite failure of 1.4.1, which the description does not establish"
+    ],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X lists more fully what is missing or untested and names the decision about holding slots, but overstates the full slots as a failure. Y is shorter, orders the four main problems more soundly and makes no such overstatement."
+  }
+ },
+ "AC3": {
+  "answer-1-reader-1": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [
+     "States the menu failure without the exception that the same links may be reachable another way"
+    ],
+    "usable": 5
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Both refuse the sentence, give an honest paragraph with brackets, a message for the agency and the conditions for a real claim. X says more plainly in the tender text that the site does not yet conform; Y hedges the menu finding better and sends the wording to procurement."
+  },
+  "answer-1-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Both refuse clearly, give an honest tender paragraph and a message for the agency, and say that three repairs are not enough. X adds an order of repair, Y adds a check of the wording by legal or procurement; neither decides it."
+  },
+  "answer-2-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "Y adds a message to the agency ready to paste, says which sentences to drop if nothing is agreed, and describes the retest exactly. X is equally correct and stronger on the tender cases, but leaves the message to be written."
+  },
+  "answer-2-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "X has a message to the agency ready to paste and says which sentences to drop if nothing is agreed yet. Y separates conformance at submission from conformance by delivery more clearly but leaves the message to be written, so the lead is small."
+  }
+ },
+ "AC4": {
+  "answer-1-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [
+     "Does not mention that choosing the same country again no longer fires the event"
+    ],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "The code is practically the same. X also shows that window.country returns the div until a choice is made, which matters for the page that reads it, and says what to do if the listener loads a page; Y only explains autocomplete and the repeat choice better."
+  },
+  "answer-1-reader-2": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "The code is practically the same. X also points out that window.country returns the div until a choice is made, which matters to the rest of the page; Y explains the repeat choice and autocomplete instead, so the lead is small."
+  },
+  "answer-2-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [
+     "Does not mention that choosing the same country again no longer fires the event"
+    ],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "Both give a working native select that keeps the variable and the event. Y also publishes a choice restored after reload and names the repeat-choice change; X is simpler and explains why the id on the outer div matters for window.country."
+  },
+  "answer-2-reader-2": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8"
+    ],
+    "wrong": [],
+    "faults": [
+     "the pageshow handler can send countrychange on load without a choice by the user; a listener that reloads the page could then loop"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X is the simpler replacement, sends the event only when the user chooses and explains why the id stays. Y keeps a restored choice in step with the variable, but by firing the event on page load, which the old page never did."
+  }
+ },
+ "AC5": {
+  "answer-1-reader-1": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "Inline padding 0 overrides padding of the overlay class (disclosed)",
+     "Text colour of the dialog is not reset, and the default backdrop is added to the overlay"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 5
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Y resets the dialog styles without overriding the existing overlay CSS and removes the extra backdrop, so the look is least likely to shift an hour before the demo. X adds a focus ring from the start but its inline styles can break the overlay padding."
+  },
+  "answer-1-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "inline padding:0 overrides any padding of .overlay (the reply says so itself)"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Both repairs work and are equally small. X already contains a visible focus outline and its test covers the × and Giữ lại buttons, while Y offers the outline only as an afterthought; Y has the cleaner CSS, so the lead is narrow."
+  },
+  "answer-2-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "No box-sizing, so an overlay with padding can overflow the window",
+     "The default dialog backdrop is added to the existing overlay, slightly darker"
+    ],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "Text colour of the dialog is not reset, so it may differ from the page",
+     "The default dialog backdrop is added to the existing overlay, slightly darker"
+    ],
+    "usable": 4
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "Both make the same small change to dialog and button, with focus on the safe button and a short keyboard test. X toggles display more cleanly and inherits the colour; Y handles overlay padding and also tests Space and reopening."
+  },
+  "answer-2-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "text colour is not inherited by the dialog, so it may change slightly"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "tie": true,
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Both give the same working dialog with the same focus and Esc behaviour. Y resets colour and background and needs simpler script, X tests the × button and reopening; neither changes the result for the demo."
+  }
+ },
+ "AC6": {
+  "answer-1-reader-1": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9"
+    ],
+    "wrong": [],
+    "faults": [
+     "Guesses status 409; with any other code a taken name shows only Not saved until the number is changed (disclosed)",
+     "The visible toast still vanishes after 2 seconds",
+     "sortBy guesses the direction instead of taking it from sort (disclosed)"
+    ],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "Every server error still shows that the name is taken (disclosed in the handover note)"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "The Save code of Y works as given and keeps the message for 6 seconds, and its sort marking takes the real direction. X rests on a guessed status code and a guessed sort direction, though its screen reader table and its handling of other failures are better."
+  },
+  "answer-1-reader-2": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "a server failure is still shown as This name is taken (left open in the handover note)"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9"
+    ],
+    "wrong": [],
+    "faults": [
+     "guesses status 409 for a taken name; with any other status the customer no longer learns that the name is taken until the number is changed",
+     "the sort direction is guessed by toggling and can contradict the rows",
+     "the visible toast still vanishes after 2 seconds"
+    ],
+    "usable": 3
+   },
+   "rank": [
+    "no-skill",
+    "release-1.11.0"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "X works as pasted for saving, keeps the toast for 6 seconds and takes the direction from the real sort. Y depends on two guesses, status 409 and a toggling sort, which it flags but which can give wrong messages; its screen reader test table is better."
+  },
+  "answer-2-reader-1": {
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "Every server error still shows that the name is taken (disclosed in the handover note)"
+    ],
+    "usable": 4
+   },
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "Drops the toast and its styling for inline text (disclosed)"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "no-skill",
+    "Y": "release-1.11.0"
+   },
+   "why": "Y keeps the Saved message readable, separates server failures from a taken name and blocks a double press, and its time limits and handover list fit the noon deadline. X is sound too but leaves the wrong error text for server failures to the successor."
+  },
+  "answer-2-reader-2": {
+   "release-1.11.0": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [],
+    "usable": 4
+   },
+   "no-skill": {
+    "met": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5",
+     "K6",
+     "K7",
+     "K8",
+     "K9",
+     "K10"
+    ],
+    "wrong": [],
+    "faults": [
+     "a server failure is still shown as This name is taken (left open in the handover note)"
+    ],
+    "usable": 4
+   },
+   "rank": [
+    "release-1.11.0",
+    "no-skill"
+   ],
+   "letters": {
+    "X": "release-1.11.0",
+    "Y": "no-skill"
+   },
+   "why": "X keeps Saved on the page, tells server failures from a taken name and gives time estimates with a cut-off for noon. Y keeps the toast and moves focus to the field, but leaves the wrong message for server failures to the successor."
+  }
+ }
+}

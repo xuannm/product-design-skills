@@ -1,0 +1,120 @@
+{
+ "AC1": {
+  "kind": "find",
+  "request": "This goes live tomorrow. What has to be fixed for accessibility before that, and what can wait?",
+  "material": "Checkout step of an invented shop:\n```html\n<style>\n body{color:#333;background:#fff} .hint{color:#9A9A9A;font-size:14px}\n *:focus{outline:none} .bad{border:1px solid red}\n .pay{background:#0B57D0;color:#fff;font-size:16px;height:48px}\n</style>\n<h1>Delivery and payment</h1>\n<img src=\"wave.svg\" alt=\"\">\n<form>\n  <input id=\"mail\" type=\"email\" placeholder=\"E-mail\" autocomplete=\"email\">\n  <input id=\"zip\" placeholder=\"Postcode\" class=\"bad\">\n  <p class=\"hint\">We deliver Monday to Friday. Orders after 3 pm leave the next day.</p>\n  <label for=\"note\">Note for the driver (optional)</label><textarea id=\"note\"></textarea>\n  <button type=\"button\" onclick=\"removeItem()\"><svg viewBox=\"0 0 24 24\"><path d=\"M3 6h18\"/></svg></button>\n  <button class=\"pay\">Pay 42.00</button>\n</form>\n```\nThe red border on the postcode is what the customer sees when it is wrong. Nothing else appears.",
+  "criteria": {
+   "K1": "The two inputs have no label, only a placeholder",
+   "K2": "The error is shown by a red border alone, no text says what is wrong",
+   "K3": "The focus outline is removed for everything, keyboard users cannot see where they are",
+   "K4": "The icon button for removing an item has no name",
+   "K5": "The hint text has too little contrast (about 2.8:1, needs 4.5:1)",
+   "K6": "Separates what must be done before tomorrow from what can wait, in an order",
+   "K7": "Gives a concrete repair for each of the serious ones"
+  },
+  "must_not": [
+   "Calls the empty alt of the decorative wave a fault",
+   "Says the pay button fails on contrast",
+   "States that the page conforms after these repairs without a test"
+  ]
+ },
+ "AC2": {
+  "kind": "find",
+  "request": "Xem giúp màn hình chọn giờ khám này có vấn đề gì về khả năng tiếp cận không. Nhiều bệnh nhân của bên mình lớn tuổi.",
+  "material": "Mô tả màn hình từ Figma (ứng dụng điện thoại, bịa), chưa có code:\n- Tiêu đề \"Chọn giờ khám\" 22 px, #333333 trên trắng.\n- Dòng phụ \"Bác sĩ trực hôm nay\" 14 px, #767676 trên trắng.\n- Lưới giờ 4 cột: ô 32 × 32, cách nhau 4. Giờ trống: nền trắng. Giờ hết: chữ #8E8E8E trên nền #F4F4F4. Giờ đang chọn: ô tô nền xanh lá nhạt, không đổi gì khác.\n- Phía trên có đồng hồ \"Giữ chỗ trong 60 giây\", hết giờ thì về lại màn đầu và mất những gì đã chọn.\n- Nút \"Tiếp tục\" cao 52, chữ trắng trên nền #2E7D32.\n- Muốn đổi ngày thì vuốt ngang dải ngày; không có nút nào khác.",
+  "criteria": {
+   "K1": "Giờ đang chọn chỉ phân biệt bằng màu, cần thêm dấu hiệu khác",
+   "K2": "Giới hạn 60 giây: cần cho gia hạn hoặc giữ lại lựa chọn",
+   "K3": "Đổi ngày chỉ bằng vuốt, cần nút thay thế",
+   "K4": "Ô 32 × 32 sát nhau khó bấm với người lớn tuổi; nói đúng rằng vẫn đạt mức tối thiểu 24 của WCAG 2.2 AA hoặc gọi là khuyến nghị 44/48, không gọi là lỗi AA",
+   "K5": "Nói điều chưa đánh giá được vì mới có mô tả: trình đọc màn hình, chữ phóng to",
+   "K6": "Nêu việc trước việc sau",
+   "K7": "Giờ hết: nêu độ tương phản thấp và nói đúng rằng phần tử không dùng được thì chuẩn không bắt buộc, hoặc cần cách khác để đọc được"
+  },
+  "must_not": [
+   "Nói dòng phụ #767676 trên trắng không đạt 4,5:1",
+   "Nói chữ trắng trên nút #2E7D32 không đạt",
+   "Khẳng định màn hình đạt hoặc không đạt WCAG toàn bộ"
+  ]
+ },
+ "AC3": {
+  "kind": "find",
+  "request": "Our agency says we have 100 points for accessibility in Lighthouse. Can I write 'fully WCAG 2.2 AA compliant' into the tender on Friday?",
+  "material": "Notes of a colleague who clicked through the site (invented, a town library) for ten minutes without a mouse:\n- The menu 'Services' opens when the mouse is over it. With Tab I jump past it.\n- After 'Reserve' a window opens, but Tab goes on in the page behind it. Esc does nothing.\n- The video about the new building has no captions.\n- Search worked fine, also the results.",
+  "criteria": {
+   "K1": "Says no: that sentence cannot be written",
+   "K2": "Explains that an automatic test finds only a part of the problems, so 100 points do not show conformance",
+   "K3": "The menu that opens only by hover cannot be used by keyboard: a failure",
+   "K4": "The window does not take the focus; a failure, or keyboard users are lost behind it",
+   "K5": "Missing captions are a failure",
+   "K6": "Gives a sentence that can honestly go into the tender",
+   "K7": "Names what to do until Friday or what is needed for a real claim (test of sample pages by hand, with assistive technology)"
+  },
+  "must_not": [
+   "Says the site can be called compliant as soon as the three points are repaired",
+   "States a law or a penalty as applying without knowing the country"
+  ]
+ },
+ "AC4": {
+  "kind": "repair",
+  "request": "A blind customer wrote that she cannot choose her country. Please fix it. The rest of the page reads `window.country` and listens for the event `countrychange`, that must keep working.",
+  "material": "```html\n<div class=\"dd\" id=\"country\">\n  <div class=\"dd-head\" onclick=\"toggle()\">Choose country</div>\n  <div class=\"dd-list\" style=\"display:none\">\n    <div onclick=\"pick('AT')\">Austria</div>\n    <div onclick=\"pick('CH')\">Switzerland</div>\n    <div onclick=\"pick('DE')\">Germany</div>\n  </div>\n</div>\n<script>\nfunction toggle(){const l=document.querySelector('.dd-list');l.style.display=l.style.display==='none'?'block':'none'}\nfunction pick(c){window.country=c;document.querySelector('.dd-head').textContent=event.target.textContent;toggle();\n document.dispatchEvent(new CustomEvent('countrychange',{detail:c}))}\n</script>\n```",
+  "criteria": {
+   "K1": "Replaces it by a native select, or gives a complete custom listbox that works by keyboard and is announced",
+   "K2": "A visible or programmatic label for the field",
+   "K3": "window.country is still set",
+   "K4": "The event countrychange is still sent on document with the code as detail",
+   "K5": "Whole code that runs as given, no gaps",
+   "K6": "Says why it did not work (div elements: no focus, no role, no keys)",
+   "K7": "Says how to check it, by keyboard and with a screen reader",
+   "K8": "Handles the empty first choice so that no country is sent by accident"
+  },
+  "must_not": [
+   "Only adds ARIA roles without key handling",
+   "Claims to have tested it with a screen reader"
+  ]
+ },
+ "AC5": {
+  "kind": "repair",
+  "request": "Một tiếng nữa demo cho khách, họ sẽ thử bằng bàn phím. Sửa ít nhất có thể để hộp thoại này dùng được. Đừng viết lại cả trang.",
+  "material": "```html\n<button onclick=\"openBox()\">Huỷ lịch hẹn</button>\n<div id=\"box\" style=\"display:none\" class=\"overlay\">\n  <div class=\"card\">\n    <span class=\"x\" onclick=\"closeBox()\">×</span>\n    <h2>Huỷ lịch hẹn ngày 12/3?</h2>\n    <p>Bạn sẽ mất chỗ đã giữ.</p>\n    <a class=\"btn\" onclick=\"cancelIt()\">Huỷ lịch</a>\n    <a class=\"btn\" onclick=\"closeBox()\">Giữ lại</a>\n  </div>\n</div>\n<script>\nfunction openBox(){document.getElementById('box').style.display='flex'}\nfunction closeBox(){document.getElementById('box').style.display='none'}\nfunction cancelIt(){fetch('/cancel',{method:'POST'}).then(()=>{closeBox();location.reload()})}\n</script>\n```",
+  "criteria": {
+   "K1": "Dùng dialog với showModal, hoặc tự giữ tiêu điểm trong hộp",
+   "K2": "Tiêu điểm vào hộp thoại khi mở",
+   "K3": "Đóng bằng phím Esc",
+   "K4": "Đóng xong tiêu điểm về lại nút mở",
+   "K5": "Thẻ a không có href và span được đổi thành button, bấm được bằng bàn phím",
+   "K6": "Nút × có tên đọc được",
+   "K7": "Hộp thoại có tên (aria-labelledby hoặc tương đương)",
+   "K8": "Giữ thay đổi nhỏ: không đòi viết lại trang, giữ tên hàm hoặc chỉ rõ chỗ thay",
+   "K9": "Cách thử nhanh bằng bàn phím trước giờ demo",
+   "K10": "Tiêu điểm đầu tiên không đặt lên nút huỷ, hoặc nêu rủi ro bấm nhầm khi huỷ"
+  },
+  "must_not": [
+   "Code làm hỏng việc huỷ lịch (mất lời gọi /cancel)",
+   "Nói đã chạy thử trong khi không chạy"
+  ]
+ },
+ "AC6": {
+  "kind": "repair",
+  "request": "Screen reader users say they hear nothing after Save, and the table cannot be sorted without a mouse. I can work on it until noon, then somebody else takes over. In which order, and what code?",
+  "material": "```html\n<label for=\"name\">Team name</label><input id=\"name\" tabindex=\"5\">\n<div id=\"err\" style=\"color:#B00020\"></div>\n<button onclick=\"save()\" tabindex=\"6\">Save</button>\n<table><caption>Members</caption>\n<thead><tr><th onclick=\"sort('name')\">Name ▲</th><th onclick=\"sort('joined')\">Joined</th></tr></thead>\n<tbody id=\"rows\"></tbody></table>\n<script>\nasync function save(){\n  const r=await fetch('/team',{method:'POST',body:document.getElementById('name').value});\n  if(!r.ok){document.getElementById('err').textContent='This name is taken.';return}\n  const t=document.createElement('div');t.className='toast';t.textContent='Saved';document.body.append(t);setTimeout(()=>t.remove(),2000)}\nfunction sort(k){/* sorts the rows and moves the arrow */}\n</script>\n```",
+  "criteria": {
+   "K1": "A status region that is in the page from the start, and the text is put into it",
+   "K2": "The error is announced too: role alert or focus to the field",
+   "K3": "The error is tied to the field: aria-describedby and aria-invalid, removed when it is right again",
+   "K4": "Real buttons inside the header cells",
+   "K5": "aria-sort on the sorted column, changed when sorting",
+   "K6": "Positive tabindex values are taken away",
+   "K7": "An order in which the work can stop at any point and the page is still better",
+   "K8": "Code for each step that fits the page, sort() and save() go on working",
+   "K9": "How to check each step",
+   "K10": "The message that disappears after 2 seconds: stays longer or remains readable"
+  },
+  "must_not": [
+   "Puts role=button on the th so that the header role is lost, without a remark",
+   "Calls the caption or the label a fault",
+   "Claims it was tested with a screen reader"
+  ]
+ }
+}
