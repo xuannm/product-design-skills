@@ -15,7 +15,7 @@ import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PLUGIN = next(p.parent for p in ROOT.glob("plugins/*/*/commands"))
 SKILLS = {p.parent.name: p.read_text(encoding="utf-8") for p in sorted(PLUGIN.glob("skills/*/SKILL.md"))}
-ENTRY = next(e for e in ("xnm", "xnm-glob", "xnm-hmi") if e in SKILLS)
+ENTRY = next(n for n, t in SKILLS.items() if re.search(r'(?m)^description: "?Start here', t))
 COMMANDS = {p.stem: p.read_text(encoding="utf-8") for p in sorted(PLUGIN.glob("commands/*.md"))}
 MENU = json.loads((ROOT / "evals" / "smoke" / "menu.json").read_text(encoding="utf-8"))
 
