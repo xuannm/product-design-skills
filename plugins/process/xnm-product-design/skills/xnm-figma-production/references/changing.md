@@ -11,7 +11,7 @@
 6. **Look at the picture** of each frame that changed, and of one that uses the same component.
 
 ## From comments in the file
-Read the open comments of the page with their place; each gets a line: done, done another way, advised against, question. Resolving or answering in the file needs the user's yes. The whole loop: `topic-life.md` of `xnm-design-workflows`.
+Read the open comments of the page with their place, also without being asked when the talk comes back to a file that was handed over; each gets a line: done, done another way, advised against, question. What is new, what stands at the pin and what has no line yet: `scripts/figma_comments.py` and `scripts/deck_look.js`, steps in `review-deck.md`. Resolving or answering in the file needs the user's yes. The whole loop: `topic-life.md` of `xnm-design-workflows`.
 
 ## Summary for the owner
 | Layer | Before | After | Moved with it |

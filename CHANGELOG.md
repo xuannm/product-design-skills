@@ -2,6 +2,12 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added, or renamed or removed with a replacement that is named here, the first when something goes without a replacement or your files can no longer be read.
 
+## Unreleased
+
+- **Decks are looked over by a script:** `deck_look.js` names texts that touch, leave their box or are covered, places nobody filled in and wrong page numbers.
+- **Comments in a Figma file are read without being asked,** each time the talk comes back to a deck: `figma_comments.py` tells new from old and keeps one line for each, `deck_look.js` says what stands at the pin.
+- **A small pale `xnm`** in the corner at the bottom right of decks, document pages, flow pages, HTML reports, presentations and boards. `"watermark": false` leaves it out. Never on a prototype.
+
 ## 1.12.1 (2027-01-02)
 
 - Each command marks with * what it cannot do without, also in the hint behind its name; the form asks for it before the skill is loaded.

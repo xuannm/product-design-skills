@@ -27,6 +27,7 @@ Research, strategy, roadmap, benchmark, review, in Figma, PowerPoint or any othe
 | Cover | filled with the main colour, thin rings on the right with one large number if there is one, title 124, cards for author and approver with name, role, department, and the mark of confidence |
 | Page | bar 8 high, label in spaced capitals 20, title 50 semibold, 72 free at each side, logo at the top right |
 | Foot | a thin line, name and department, "`<Company>` Confidential", source, page number in two digits |
+| Mark | `xnm`, 11 high, pale, in the corner at the bottom right, below everything else; `"watermark": false` leaves it out. By hand or in PowerPoint the same |
 
 | What it is | Built with |
 |---|---|
@@ -141,7 +142,7 @@ On the cover `author` and `approver` take `name`, `role`, `department`; `number`
 **Without a connection that writes:** give the pages as text, title and picture of each, or a deck in the form that was asked for. Do not say that something is in Figma.
 
 ## A document that is already there
-`scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full, too empty, cut off, without a picture, or full of codes. Set `READ` to `slide` when it is projected. Letters inside copied screens are not counted. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
+`scripts/deck_look.js` looks over the pages of any deck for texts that touch, leave their box or are covered, after building and after each change ("After building" in `review-deck.md`). `scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full, too empty, cut off, without a picture, or full of codes. Set `READ` to `slide` when it is projected. Letters inside copied screens are not counted. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
 
 ## As PDF
 In Figma: menu File, "Export frames to PDF", for all frames of the page. The names begin with 01, 02 …; look at the order of the finished file before it is sent.

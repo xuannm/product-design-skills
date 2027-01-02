@@ -22,6 +22,7 @@ BASIS = ("research", "data", "complaint", "assumed")
 KINDS = {"phone": (390, 780), "tablet": (820, 1100), "desktop": (1280, 800), "wide": (1280, 720)}
 TYPES = {".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".mp4": "video/mp4", ".webm": "video/webm", ".woff2": "font/woff2", ".vtt": "text/vtt"}
 BRAND = {"accent": "#2447d8", "ink": "#12151c", "paper": "#ffffff", "band": "#12151c", "on_band": "#ffffff"}
+MARK = 'body::after{content:"xnm";content:"xnm" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.45;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
 
 
 class Wrong(Exception):
@@ -310,7 +311,7 @@ def page(s, src, frames):
     safe = lambda x: json.dumps(x, ensure_ascii=False).replace("<", "\\u003c")
     data = {"langs": s.langs, "words": s.words, "views": [[a, [n[x] for x in s.langs]] for a, n in views], "frames": frames, "title": s.text(d["title"]), "step": [s.ui("step")[x] for x in s.langs]}
     return '<!DOCTYPE html>\n<html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><meta name="description" content="%s"><meta name="author" content="%s"><style>%s\n%s</style></head><body>\n%s<main>\n%s\n</main>%s%s\n<script type="application/json" id="data">%s</script>\n<script>%s</script></body></html>\n' % (
-        s.langs[0], alt(d["title"]), alt(d.get("promise", "")), alt(d.get("author", "")), look, (HERE / "site.css").read_text(encoding="utf-8"), top, "\n".join(o), foot, bar, safe(data), (HERE / "site.js").read_text(encoding="utf-8"))
+        s.langs[0], alt(d["title"]), alt(d.get("promise", "")), alt(d.get("author", "")), look, (HERE / "site.css").read_text(encoding="utf-8") + (MARK if d.get("watermark", True) else ""), top, "\n".join(o), foot, bar, safe(data), (HERE / "site.js").read_text(encoding="utf-8"))
 
 
 def build(s, folder=None, one=None):

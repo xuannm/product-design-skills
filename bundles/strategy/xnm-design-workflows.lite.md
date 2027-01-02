@@ -569,7 +569,7 @@ The card of `session.md`, with its tables for versions and feedback. Begin it wh
 
 ## The loop with comments
 1. Show the version and say what it is meant to answer. One question at most.
-2. Comments come in the talk, in the design file, or on a picture. In the file: read the open ones and name how many there are; a comment nobody can place is asked about.
+2. Comments come in the talk, in the design file, or on a picture. In the file: read the open ones without being asked, tell the new ones from the old and find what stands at each pin (`review-deck.md` of `xnm-figma-production`), and name how many there are; a comment nobody can place is asked about.
 3. Give each comment a line: **done** · **done another way**, with the reason · **advised against**, with what it would cost; the user decides · **question**. Never leave one out in silence.
 4. Change only what the comment reaches (`changing.md` of `xnm-figma-production`). The same fault elsewhere in this topic: mend it too and say so.
 5. Show it again with the lines. Resolve a comment in the file, or answer there, only when the user wants it.

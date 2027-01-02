@@ -2,16 +2,27 @@
 
 For the results of a review, an audit or a comparison of two design files that go into a Figma design file. One look and one way of telling, built by a script, so that two reviews made on two days look and read like one series.
 
-**Contents:** The way · Order of the pages · How it is written · The look · A team's own template · Form of the file
+**Contents:** The way · After building, and when remarks come · Order of the pages · How it is written · The look · A team's own template · Form of the file
 
 ## The way
 1. Finish the review first: findings proved, joined, weighed. The deck invents nothing and repeats no list.
 2. `python scripts/review_deck.py example deck.json`, then replace every word of the example by the content, in the language of the document (English, unless the project is set up in another language or the user names one), `words` too. Leave out pages that have nothing to say; repeat `screen`, `table` and `part` as often as needed.
 3. Screens: `node` is the ID of a frame in the same file, which is copied at the right size; `hash` is the picture of a screen from another file, uploaded before with the tool that uploads pictures. `marks` and `pins` are places from 0 to 1.
 4. `check` until nothing is found that is not meant. `build`, then run each part in order with the tool that runs code in a Figma file, on a new page. Nothing that is there is changed.
-5. **Look at every page** as a picture: covered words, marks beside their place, empty halves. Then hand over the link and two sentences.
+5. **Look over the pages** as the next part says, and at each as a picture: marks beside their place, empty halves. Then hand over the link and two sentences.
 
 Without a connection that writes, or without Python: build the same pages by hand from this page and the example.
+
+## After building, and when remarks come
+**Look over the pages** after building, after each change and after a translation: run `scripts/deck_look.js` in the file, its first line filled in (`page`; for a template `template: true`). It changes nothing and names texts that touch or cover each other, leave their box or their page, places nobody filled in and wrong page numbers. Mend what is meant by nobody, run it again, then look at each page as a picture: taste and sense it does not see.
+
+**Comments in the file are read without being asked:** each time the talk comes back to a deck that was handed over, and before it is called finished.
+1. Save the answer of the tool that reads comments. `python scripts/figma_comments.py new comments.json --log log.json --pins pins.json` says what came since the last time. No Python: compare with your own last list.
+2. Put the pins into `deck_look.js`: it says which page, and which words stand at the pin. "This is too close" is measured there, not guessed.
+3. Mend it, and the same fault on every other page. Then one line for each: `python scripts/figma_comments.py answer log.json ID done "what changed"`, or `other`, `against`, `question`.
+4. `check` names comments without a line; none may be left. Show the lines. Resolving or answering in the file needs the user's yes.
+
+A remark that holds for more than this deck is a rule: offer to keep it for the next one. The log and the comments stay with the project.
 
 ## Order of the pages
 | Page | `kind` | Says |
@@ -59,7 +70,7 @@ A light colour of the year serves as `second`, its deep version as `main`: white
 Does the team have one, or a deck it likes: read its main colour, faces, logo and the mark in its foot, and set `colors`, `fonts`, `logo` and `classification`; the layout stays. Logo: upload both pictures (coloured, white) into the target file and give their hashes: `"logo": {"color": "...", "white": "..."}`. These values belong to the team's file and are written nowhere else.
 
 ## Form of the file
-`name` (of the Figma page), `author` (`name`, `department`), `classification`, `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
+`name` (of the Figma page), `author` (`name`, `department`), `classification`, `watermark` (`false`: without the small `xnm` in the corner), `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
 
 Parts of `side`: `gap`, `steps` (`tone` `bad` or `next`), `list`, `note`, `table`, `part`. Sketches of an idea: `change` (words or a `node` each), `flow`, `bars`. `links` is a list of `{"text", "url"}`; in a design file the address of a frame is `https://www.figma.com/design/<key>/?node-id=<id with a hyphen>`. In `contrast`, `a` and `b` are `{"text", "from": {"text", "url"}}`. A cell is text, `{"links"}` or `{"text", "tone", "strong", "strike"}`; `bad` in a table names the rows that are coloured, from 0.
 

@@ -57,6 +57,7 @@ OUTLINES = {
     "plan": ("a plan of a study, a roadmap, a strategy", [("overview", "Overview", "", "what is decided at the end, and why now", ["facts"]), ("figures", "At a glance", "", "what is known today", ["charts"]), ("problems", "Questions", "", "what we do not know yet", ["cards"]), ("detail-1", "How", "Detail", "the way, step by step", ["facts"])] + BACK[:1] + BACK[2:]),
     "status": ("where a project stands", FRONT + [("detail-1", "First blocker", "Detail", "what holds the most up, as a sentence", ["text"])] + BACK),
 }
+MARK = 'body::after{content:"xnm";content:"xnm" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.45;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
 
 
 class Wrong(Exception):
@@ -596,7 +597,7 @@ def page(r, src):
     return ('<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><style>%s\n%s</style></head><body>'
             '<header id="bar"><button id="menu" aria-expanded="false" aria-controls="side">%s</button><a class="home" href="#%s">%s</a>%s%s%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
             '<footer id="foot">%s<span class="last">%s</span></footer><dialog id="big"><button>%s</button><div></div></dialog><div id="tip" hidden></div><script type="application/json" id="data">%s</script><script>%s</script></body></html>') % (
-        r.langs[0], "rtl" if re.match(r"(ar|he|fa|ur|yi|ps|ckb|dv)(-|$)", r.langs[0], re.I) else "ltr", e(r.text(d["title"])[0]), look + night, CSS, more, r.parts[0]["id"], logo, name, langs, pair, UI["menu"], "".join(menu), "".join(body), near, facts, notice, close, data, JS)
+        r.langs[0], "rtl" if re.match(r"(ar|he|fa|ur|yi|ps|ckb|dv)(-|$)", r.langs[0], re.I) else "ltr", e(r.text(d["title"])[0]), look + night, CSS + (MARK if d.get("watermark", True) else ""), more, r.parts[0]["id"], logo, name, langs, pair, UI["menu"], "".join(menu), "".join(body), near, facts, notice, close, data, JS)
 
 
 def content(f):

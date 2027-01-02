@@ -403,7 +403,7 @@ def parts(d, old=None):
     said = ("page", "kind", "contents", "shared", "facts", "notes", "key", "rule", "else", "nothing", "screens", "new", "changed")
     def make(job):
         keep = set(drawn[slice(*job["screens"])]) if job.get("screens") else set()
-        some = dict({k: d[k] for k in ("name", "topic", "goal", "remark", "stamp", "device", "total", "colors", "font") if d.get(k)}, words={k: d["words"][k] for k in said}, pages=d["pages"][slice(*job["pages"])] if job.get("pages") else [],
+        some = dict({k: d[k] for k in ("name", "topic", "goal", "remark", "stamp", "device", "total", "colors", "font") if d.get(k)}, words={k: d["words"][k] for k in said}, **({"watermark": False} if d.get("watermark") is False else {}), pages=d["pages"][slice(*job["pages"])] if job.get("pages") else [],
                     screens={k: {x: y for x, y in s.items() if y is not None and x not in ("exits", "buttons") and (x != "ui" or k in keep)} for k, s in d["screens"].items()})
         return code.replace("/*DECK*/null", json.dumps(some, ensure_ascii=False, separators=(",", ":")), 1).replace("/*JOB*/null", json.dumps(job), 1)
     todo, out, job, last = [("screens", i) for i in range(len(drawn))] + [("pages", i) for i in range(d["total"])], [], {"first": True}, None

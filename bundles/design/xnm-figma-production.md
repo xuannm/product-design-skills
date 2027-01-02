@@ -169,7 +169,7 @@ Icons as vector shapes, one component each. Photographs as image fills, with a n
 6. **Look at the picture** of each frame that changed, and of one that uses the same component.
 
 ## From comments in the file
-Read the open comments of the page with their place; each gets a line: done, done another way, advised against, question. Resolving or answering in the file needs the user's yes. The whole loop: `topic-life.md` of `xnm-design-workflows`.
+Read the open comments of the page with their place, also without being asked when the talk comes back to a file that was handed over; each gets a line: done, done another way, advised against, question. What is new, what stands at the pin and what has no line yet: `scripts/figma_comments.py` and `scripts/deck_look.js`, steps in `review-deck.md`. Resolving or answering in the file needs the user's yes. The whole loop: `topic-life.md` of `xnm-design-workflows`.
 
 ## Summary for the owner
 | Layer | Before | After | Moved with it |
@@ -256,6 +256,7 @@ Research, strategy, roadmap, benchmark, review, in Figma, PowerPoint or any othe
 | Cover | filled with the main colour, thin rings on the right with one large number if there is one, title 124, cards for author and approver with name, role, department, and the mark of confidence |
 | Page | bar 8 high, label in spaced capitals 20, title 50 semibold, 72 free at each side, logo at the top right |
 | Foot | a thin line, name and department, "`<Company>` Confidential", source, page number in two digits |
+| Mark | `xnm`, 11 high, pale, in the corner at the bottom right, below everything else; `"watermark": false` leaves it out. By hand or in PowerPoint the same |
 
 | What it is | Built with |
 |---|---|
@@ -370,7 +371,7 @@ On the cover `author` and `approver` take `name`, `role`, `department`; `number`
 **Without a connection that writes:** give the pages as text, title and picture of each, or a deck in the form that was asked for. Do not say that something is in Figma.
 
 ## A document that is already there
-`scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full, too empty, cut off, without a picture, or full of codes. Set `READ` to `slide` when it is projected. Letters inside copied screens are not counted. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
+`scripts/deck_look.js` looks over the pages of any deck for texts that touch, leave their box or are covered, after building and after each change ("After building" in `review-deck.md`). `scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full, too empty, cut off, without a picture, or full of codes. Set `READ` to `slide` when it is projected. Letters inside copied screens are not counted. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
 
 ## As PDF
 In Figma: menu File, "Export frames to PDF", for all frames of the page. The names begin with 01, 02 …; look at the order of the finished file before it is sent.
@@ -384,6 +385,8 @@ In Figma: menu File, "Export frames to PDF", for all frames of the page. The nam
 # The flows of a feature in Figma
 
 For "document the UX flow", "wireflow", "screen flow for the team", "flow for developers". A feature is told use case by use case, as a document of numbered pages of one width: cover, history, overview, then **one page for each use case**. It is never one long line of screens for the whole feature.
+
+**Contents:** Rules · What each reader opens · The pages · Several displays · History · PDF · Making it · The file
 
 ## Rules
 | Code | Rule |
@@ -464,6 +467,7 @@ python scripts/flows.py build flows.json --out parts/
 | Field | Holds |
 |---|---|
 | `name`, `title`, `goal`, `version`, `date`, `remark` | name of the topic, headline, and what stands in the foot of every page. Say in `remark` if it is a proposal or invented |
+| `watermark` | `false` leaves out the small pale `xnm` in the corner of each page |
 | `author`, `approved`, `status` | for the cover. Nobody has approved it: leave `approved` out, the cover says so |
 | `history` | written by the script, see below |
 | `device` | `w`, `h` of the screens. Wider than high: wide columns |
@@ -664,16 +668,27 @@ Look only · say what to change · change a copy · change what was agreed · re
 
 For the results of a review, an audit or a comparison of two design files that go into a Figma design file. One look and one way of telling, built by a script, so that two reviews made on two days look and read like one series.
 
-**Contents:** The way · Order of the pages · How it is written · The look · A team's own template · Form of the file
+**Contents:** The way · After building, and when remarks come · Order of the pages · How it is written · The look · A team's own template · Form of the file
 
 ## The way
 1. Finish the review first: findings proved, joined, weighed. The deck invents nothing and repeats no list.
 2. `python scripts/review_deck.py example deck.json`, then replace every word of the example by the content, in the language of the document (English, unless the project is set up in another language or the user names one), `words` too. Leave out pages that have nothing to say; repeat `screen`, `table` and `part` as often as needed.
 3. Screens: `node` is the ID of a frame in the same file, which is copied at the right size; `hash` is the picture of a screen from another file, uploaded before with the tool that uploads pictures. `marks` and `pins` are places from 0 to 1.
 4. `check` until nothing is found that is not meant. `build`, then run each part in order with the tool that runs code in a Figma file, on a new page. Nothing that is there is changed.
-5. **Look at every page** as a picture: covered words, marks beside their place, empty halves. Then hand over the link and two sentences.
+5. **Look over the pages** as the next part says, and at each as a picture: marks beside their place, empty halves. Then hand over the link and two sentences.
 
 Without a connection that writes, or without Python: build the same pages by hand from this page and the example.
+
+## After building, and when remarks come
+**Look over the pages** after building, after each change and after a translation: run `scripts/deck_look.js` in the file, its first line filled in (`page`; for a template `template: true`). It changes nothing and names texts that touch or cover each other, leave their box or their page, places nobody filled in and wrong page numbers. Mend what is meant by nobody, run it again, then look at each page as a picture: taste and sense it does not see.
+
+**Comments in the file are read without being asked:** each time the talk comes back to a deck that was handed over, and before it is called finished.
+1. Save the answer of the tool that reads comments. `python scripts/figma_comments.py new comments.json --log log.json --pins pins.json` says what came since the last time. No Python: compare with your own last list.
+2. Put the pins into `deck_look.js`: it says which page, and which words stand at the pin. "This is too close" is measured there, not guessed.
+3. Mend it, and the same fault on every other page. Then one line for each: `python scripts/figma_comments.py answer log.json ID done "what changed"`, or `other`, `against`, `question`.
+4. `check` names comments without a line; none may be left. Show the lines. Resolving or answering in the file needs the user's yes.
+
+A remark that holds for more than this deck is a rule: offer to keep it for the next one. The log and the comments stay with the project.
 
 ## Order of the pages
 | Page | `kind` | Says |
@@ -721,7 +736,7 @@ A light colour of the year serves as `second`, its deep version as `main`: white
 Does the team have one, or a deck it likes: read its main colour, faces, logo and the mark in its foot, and set `colors`, `fonts`, `logo` and `classification`; the layout stays. Logo: upload both pictures (coloured, white) into the target file and give their hashes: `"logo": {"color": "...", "white": "..."}`. These values belong to the team's file and are written nowhere else.
 
 ## Form of the file
-`name` (of the Figma page), `author` (`name`, `department`), `classification`, `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
+`name` (of the Figma page), `author` (`name`, `department`), `classification`, `watermark` (`false`: without the small `xnm` in the corner), `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
 
 Parts of `side`: `gap`, `steps` (`tone` `bad` or `next`), `list`, `note`, `table`, `part`. Sketches of an idea: `change` (words or a `node` each), `flow`, `bars`. `links` is a list of `{"text", "url"}`; in a design file the address of a frame is `https://www.figma.com/design/<key>/?node-id=<id with a hyphen>`. In `contrast`, `a` and `b` are `{"text", "from": {"text", "url"}}`. A cell is text, `{"links"}` or `{"text", "tone", "strong", "strike"}`; `bad` in a table names the rows that are coloured, from 0.
 
@@ -747,6 +762,48 @@ A person builds from it in this order: variables, styles, components, screens, l
 If only reading is possible, read first and give the difference to what is there, not a whole new design.
 
 Later, when writing is possible, the same files are the plan. Until then no sentence says "synchronised", "imported" or "updated".
+
+---
+
+## File: `scripts/deck_look.js`
+
+// Looks over the pages of a deck that stands in a Figma file and says what the eye stumbles over: texts that touch, a text that leaves its box or its page, a text that is covered, a place nobody filled in, a wrong page number. Changes nothing.
+// Run it with the tool that runs code in the file, after building, after each change and after a translation. page: ID of the Figma page (empty: the present one). ids: only these frames (empty: all frames of the page).
+// skip: copied screens, whose own letters are not judged. template: true when places to fill in are meant to be there.
+// pins: comments of the file as {id, node, x, y, w, h}; figma_comments.py writes them. For each comes back what stands under it and beside it.
+// It measures places, not taste, and does not see whether a sentence is right: look at every page as a picture all the same.
+const LOOK = /*LOOK*/{page: '', ids: [], skip: '^Screen', template: false, pins: []};
+const NEAR = 8, FILL = /<[^<>]{2,30}>|^LOGO$|lorem ipsum|^(Place the screen here|Screen)$/i, skip = new RegExp(LOOK.skip || '^$', 'i');
+const home = LOOK.page && await figma.getNodeByIdAsync(LOOK.page);
+if (LOOK.page && (!home || home.type !== 'PAGE')) throw new Error('page is not the ID of a page');
+if (home) await figma.setCurrentPageAsync(home);
+const wanted = LOOK.ids && LOOK.ids.length ? await Promise.all(LOOK.ids.map(i => figma.getNodeByIdAsync(i))) : figma.currentPage.children.filter(n => n.type === 'FRAME' && n.visible);
+const paints = n => Array.isArray(n.fills) && n.fills.some(p => p.visible !== false && (p.opacity ?? 1) > .9) && (n.opacity ?? 1) > .9;
+const right = b => b.x + b.width, low = b => b.y + b.height, over = (a, b) => [Math.min(right(a), right(b)) - Math.max(a.x, b.x), Math.min(low(a), low(b)) - Math.max(a.y, b.y)];
+const has = (b, x, y) => x >= b.x && x <= right(b) && y >= b.y && y <= low(b), cutTo = (s, n = 42) => { s = String(s).replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+const read = f => { const texts = [], shapes = []; let at = 0; const walk = (n, up) => { if (!n.visible || (n.opacity ?? 1) < .05) return; const i = at++, b = n.absoluteBoundingBox; if (!b) return;
+    if (n.type === 'TEXT') { if (n.characters.trim()) texts.push({n, at: i, up, s: n.characters, box: n.absoluteRenderBounds || b}); return; }
+    const copy = n !== f && skip.test(n.name); if (n !== f && (paints(n) || copy)) shapes.push({n, at: i, box: b, copy}); if (!copy) for (const c of n.children || []) walk(c, up.concat(n.id)); };
+  walk(f, []); return {texts, shapes}; };
+const pages = [], found = [], say = (f, code, what, ...n) => found.push({page: f.name, code, what, nodes: n.map(x => x.id)});
+for (const f of wanted) {
+  if (!f || !('children' in f)) { found.push({page: '', code: 'LOOK-00', what: 'a frame that was named is not there', nodes: []}); continue; }
+  const P = f.absoluteBoundingBox, {texts, shapes} = read(f); pages.push({f, texts, shapes});
+  texts.forEach((a, i) => { for (const b of texts.slice(i + 1)) { const [x, y] = over(a.box, b.box), line = y > .4 * Math.min(a.box.height, b.box.height); if (x > 2 && y > 3) say(f, 'LOOK-01', '"' + cutTo(a.s) + '" and "' + cutTo(b.s) + '" lie on each other', a.n, b.n); else if (line && x > -NEAR) say(f, 'LOOK-01', '"' + cutTo(a.s) + '" and "' + cutTo(b.s) + '" touch: ' + Math.max(0, Math.round(-x)) + ' px between them', a.n, b.n); } });
+  for (const t of texts) { const b = t.box, cx = b.x + b.width / 2, cy = b.y + b.height / 2;
+    const room = shapes.filter(s => !s.copy && s.at < t.at && s.box.height >= 24 && s.box.width >= 40 && (has(s.box, cx, cy) || has(s.box, b.x + 2, b.y + 2))).sort((p, q) => p.box.width * p.box.height - q.box.width * q.box.height)[0];
+    if (room) { const out = Math.round(Math.max(low(b) - low(room.box), room.box.y - b.y, right(b) - right(room.box), room.box.x - b.x)); if (out > 1) say(f, 'LOOK-02', '"' + cutTo(t.s) + '" leaves its box by ' + out + ' px', t.n, room.n); }
+    const gone = Math.round(Math.max(low(b) - low(P), P.y - b.y, right(b) - right(P), P.x - b.x)); if (gone > 1) say(f, 'LOOK-03', '"' + cutTo(t.s) + '" leaves the page by ' + gone + ' px', t.n);
+    const lid = shapes.find(s => { const [x, y] = over(s.box, b); return s.at > t.at && !t.up.includes(s.n.id) && x > 0 && y > 0 && x * y > .15 * b.width * b.height; }); if (lid) say(f, 'LOOK-04', '"' + cutTo(t.s) + '" is covered by "' + cutTo(lid.n.name) + '"', t.n, lid.n); }
+  const empty = [...new Set(texts.filter(t => FILL.test(t.s.trim())).map(t => cutTo(t.s)))]; if (empty.length && !LOOK.template) say(f, 'LOOK-05', 'not filled in: ' + empty.join(', '), ...texts.filter(t => FILL.test(t.s.trim())).map(t => t.n));
+  const no = texts.find(t => /^page( number)?$/i.test(t.n.name) && /^\d+$/.test(t.s.trim())), own = /^\d+/.exec(f.name); if (no && own && +no.s !== +own[0]) say(f, 'LOOK-06', 'the foot says ' + no.s.trim() + ', the name of the page ' + own[0], no.n);
+}
+const pins = []; for (const p of LOOK.pins || []) { const n = p.node && await figma.getNodeByIdAsync(p.node); if (!n || !n.absoluteBoundingBox) { pins.push({id: p.id, place: 'the layer it was pinned to is gone'}); continue; }
+  let f = n; while (f.parent && f.parent.type !== 'PAGE' && f.parent.type !== 'SECTION') f = f.parent; const q = n.absoluteBoundingBox, x = q.x + (p.x || 0), y = q.y + (p.y || 0), area = {x, y, width: p.w || 0, height: p.h || 0};
+  const {texts, shapes} = read(f), far = b => Math.hypot(Math.max(b.x - right(area), 0, area.x - right(b)), Math.max(b.y - low(area), 0, area.y - low(b)));
+  const near = texts.map(t => [far(t.box), t]).filter(t => t[0] < 160).sort((a, b) => a[0] - b[0]).slice(0, 4), under = shapes.filter(s => has(s.box, x, y) && s.box.width * s.box.height < .9 * f.width * f.height).sort((a, b) => a.box.width * a.box.height - b.box.width * b.box.height)[0];
+  pins.push({id: p.id, page: f.name, on: under ? under.n.name : 'the page itself', near: near.map(([d, t]) => ({text: cutTo(t.s, 60), px: Math.round(d), node: t.n.id}))}); }
+return {looked_at: pages.length, found, pins};
 
 ---
 
@@ -1243,6 +1300,138 @@ Later, when writing is possible, the same files are the plan. Until then no sent
 
 ---
 
+## File: `scripts/figma_comments.py`
+
+```python
+#!/usr/bin/env python3
+"""Keep count of the comments in a design file: which are new, where they point, which still wait for an answer. Standard library only, no network.
+
+  python figma_comments.py new comments.json --log log.json [--pins pins.json]     what came since the last time, oldest first; pins for deck_look.js
+  python figma_comments.py answer log.json ID done "the gap is 48 px on all pages"  one line for one comment: done, other, against or question
+  python figma_comments.py check comments.json --log log.json                      every open comment with its line; which have none
+
+comments.json is the answer of the tool that reads comments, saved as it came; several pages of it may be given one after the other. The log belongs to the project, beside the topic card, never into a library.
+It writes nothing into the design file. Whether a comment is really answered, a person says.
+Exit code: 0 nothing waits, 1 something is new or without a line, 2 wrong call or unreadable file.
+"""
+import argparse, json, pathlib, sys
+
+WAYS = {"done": "done", "other": "done another way", "against": "advised against", "question": "question"}
+
+
+class Wrong(Exception):
+    pass
+
+
+def read(path):
+    try:
+        return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError) as x:
+        raise Wrong("cannot read %s: %s" % (path, x))
+    except json.JSONDecodeError as x:
+        raise Wrong("%s is no valid JSON: %s" % (path, x))
+
+
+def log_of(path):
+    if not pathlib.Path(path).exists():
+        return {}
+    d = read(path)
+    if not isinstance(d, dict) or any(not isinstance(v, dict) for v in d.values()):
+        raise Wrong("%s is no log of comments" % path)
+    return d
+
+
+def place(c):
+    """Both forms in use: that of the connection (position) and that of the web interface (client_meta)."""
+    p = c.get("position") or c.get("client_meta") or {}
+    at = p.get("node_offset") or {}
+    node = p.get("nodeId") or p.get("node_id")
+    if isinstance(node, list):
+        node = node[0] if node else None
+    return {"node": node, "x": p.get("regionX", at.get("x", p.get("x", 0))), "y": p.get("regionY", at.get("y", p.get("y", 0))), "w": p.get("regionWidth", p.get("region_width", 0)), "h": p.get("regionHeight", p.get("region_height", 0))}
+
+
+def threads(paths):
+    """Open threads, oldest first: the first comment and what was answered to it."""
+    every = {}
+    for path in paths:
+        d = read(path)
+        part = d.get("comments") if isinstance(d, dict) else d
+        if not isinstance(part, list) or any(not isinstance(c, dict) or "id" not in c for c in part):
+            raise Wrong("%s holds no comments" % path)
+        for c in part:
+            every[str(c["id"])] = c
+    when = lambda c: str(c.get("createdAt") or c.get("created_at") or "")
+    parent = lambda c: str(c.get("parentId") or c.get("parent_id") or "")
+    out = []
+    for i, c in every.items():
+        if parent(c) in every or c.get("resolvedAt") or c.get("resolved_at"):
+            continue
+        answers = sorted((a for a in every.values() if parent(a) == i), key=when)
+        out.append({"id": i, "at": when(c), "text": str(c.get("message", "")).strip(), "last": str(answers[-1]["id"]) if answers else i, "answers": [str(a.get("message", "")).strip() for a in answers], "alone": not parent(c), **place(c)})
+    return sorted(out, key=lambda t: t["at"])
+
+
+def news(found, log):
+    """Never seen, or somebody wrote again below it after its line was written."""
+    return [t for t in found if t["id"] not in log or log[t["id"]].get("last", t["id"]) != t["last"]]
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="do", required=True)
+    for name in ("new", "check"):
+        p = sub.add_parser(name)
+        p.add_argument("comments", nargs="+")
+        p.add_argument("--log", required=True)
+        if name == "new":
+            p.add_argument("--pins")
+    p = sub.add_parser("answer")
+    p.add_argument("log")
+    p.add_argument("id")
+    p.add_argument("way", choices=tuple(WAYS))
+    p.add_argument("what")
+    p.add_argument("--last", help="ID of the newest answer below the comment, when there is one")
+    a = ap.parse_args()
+    try:
+        log = log_of(a.log)
+        if a.do == "answer":
+            if not a.what.strip():
+                raise Wrong("say what was done, or why not")
+            log[a.id] = {"way": a.way, "what": a.what.strip(), "last": a.last or a.id}
+            pathlib.Path(a.log).write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            print("%s: %s" % (a.id, WAYS[a.way]))
+            return 0
+        found = threads(a.comments)
+        new = news(found, log)
+        if a.do == "new":
+            for t in new:
+                print("%s  %s\n    %s" % (t["id"], "written below again" if t["id"] in log else t["at"][:16].replace("T", " "), t["text"].replace("\n", " ")))
+                for s in t["answers"]:
+                    print("    > " + s.replace("\n", " "))
+                if t["last"] != t["id"]:
+                    print("    newest answer: " + t["last"])
+            if a.pins:
+                pathlib.Path(a.pins).write_text(json.dumps([{k: t[k] for k in ("id", "node", "x", "y", "w", "h")} for t in new if t["node"]], separators=(",", ":")), encoding="utf-8")
+            print("%d open, %d new" % (len(found), len(new)))
+            return 1 if new else 0
+        fresh = {t["id"] for t in new}
+        for t in found:
+            line = "NO LINE YET" if t["id"] in fresh else "%s: %s" % (WAYS[log[t["id"]]["way"]], log[t["id"]]["what"])
+            print("| %s | %s |" % (t["text"].replace("\n", " ").replace("|", "/"), line.replace("|", "/")))
+        print("%d open, %d without a line" % (len(found), len(new)))
+        return 1 if new else 0
+    except (Wrong, KeyError, TypeError, AttributeError) as x:
+        print("WRONG:", x if isinstance(x, Wrong) else "the file is not in the right form: %r" % x, file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
 ## File: `scripts/figma_document.js`
 
 // Reads a document that is already in a Figma file and says where it is no page: too long, letters too small, too full, too empty, cut off, without a picture, full of codes. Changes nothing.
@@ -1412,6 +1601,7 @@ if (JOB.screens) { let s = shelf.children.find(n => n.type === 'SECTION' && n.na
   s.resizeWithoutConstraints(4240, y + tall + 120); }
 known();
 for (const q of JOB.pages ? D.pages : []) await leaf(q);
+if (D.watermark !== false && JOB.pages) for (const [, id] of made) { const f = await figma.getNodeByIdAsync(id); if (f.type !== 'FRAME') continue; const m = figma.createText(); m.fontName = {family: FAM, style: R}; m.fontSize = 11; m.characters = 'xnm'; m.name = 'Mark'; m.fills = [C('soft')]; m.opacity = .45; put(m, f, 1848 - m.width, f.height - 20); }     // small mark of the library; "watermark": false leaves it out
 // links between the pages, once all of them stand: a layer called "To page 7" leads there
 if (JOB.last) { const at = {}; for (const f of page.children) at[parseInt(f.name)] = f.id; for (const n of page.findAll(z => z.name.startsWith('To page '))) if (at[n.name.slice(8)]) link(n, at[n.name.slice(8)]); }
 for (const [t, id] of late) await t.setTextStyleIdAsync(id);
@@ -1535,6 +1725,7 @@ for (let i = FROM; i < D.pages.length; i++) { if (D.upto !== undefined && i >= D
   const used = b.children.reduce((q, c) => q + c.height, 0) + b.itemSpacing * (b.children.length - 1); report.push({page: i + 1, over: Math.max(0, Math.round(used - b.height)), full: Math.round(used / b.height * 100)});
   if (D.format === 'report' && used > b.height + 2) { report[report.length - 1].over = 0; b.primaryAxisAlignItems = 'MIN'; b.layoutSizingVertical = 'HUG'; f.layoutSizingVertical = 'HUG'; } }     // a page of a report grows, it never gets lower than 1080
 { const all = page.children.filter(n => n.type === 'FRAME' && /^\d\d+ /.test(n.name)).sort((a, b) => parseInt(a.name) - parseInt(b.name)); let y = 0; for (let i = 0; i < all.length; i += cols4) { const row = all.slice(i, i + cols4); row.forEach((n, k) => { n.x = k * (W + 120); n.y = y; }); y += Math.max(...row.map(n => n.height)) + 160; } }     // pages of a report differ in height
+if (D.watermark !== false) for (const [k, id] of made.entries()) { const f = await figma.getNodeByIdAsync(id), m = figma.createText(); m.fontName = {family: FAM, style: R}; m.fontSize = 11; m.characters = 'xnm'; m.name = 'Mark'; f.appendChild(m); m.layoutPositioning = 'ABSOLUTE'; m.fills = [C(D.pages[FROM + k].kind === 'cover' ? 'paper' : 'soft')]; m.opacity = .45; m.x = W - M - m.width; m.y = f.height - 20; m.constraints = {horizontal: 'MAX', vertical: 'MAX'}; }     // small mark of the library; "watermark": false leaves it out
 for (const [t, id] of late) if (!t.removed) await t.setTextStyleIdAsync(id);
 return {page: page.id, frames: made, over: report.filter(x => x.over > 2), empty: report.filter(x => x.full < 67), no_picture: blank, note: 'over = pixels that do not fit: shorten or divide that page, never make the letters smaller. empty = less than two thirds used: a larger picture, or two pages in one. no_picture = still needs its screen'};
 
@@ -2852,7 +3043,7 @@ def parts(d, old=None):
     said = ("page", "kind", "contents", "shared", "facts", "notes", "key", "rule", "else", "nothing", "screens", "new", "changed")
     def make(job):
         keep = set(drawn[slice(*job["screens"])]) if job.get("screens") else set()
-        some = dict({k: d[k] for k in ("name", "topic", "goal", "remark", "stamp", "device", "total", "colors", "font") if d.get(k)}, words={k: d["words"][k] for k in said}, pages=d["pages"][slice(*job["pages"])] if job.get("pages") else [],
+        some = dict({k: d[k] for k in ("name", "topic", "goal", "remark", "stamp", "device", "total", "colors", "font") if d.get(k)}, words={k: d["words"][k] for k in said}, **({"watermark": False} if d.get("watermark") is False else {}), pages=d["pages"][slice(*job["pages"])] if job.get("pages") else [],
                     screens={k: {x: y for x, y in s.items() if y is not None and x not in ("exits", "buttons") and (x != "ui" or k in keep)} for k, s in d["screens"].items()})
         return code.replace("/*DECK*/null", json.dumps(some, ensure_ascii=False, separators=(",", ":")), 1).replace("/*JOB*/null", json.dumps(job), 1)
     todo, out, job, last = [("screens", i) for i in range(len(drawn))] + [("pages", i) for i in range(d["total"])], [], {"first": True}, None
@@ -3214,7 +3405,7 @@ const KIND = {
 function mid1(s, x, y, w, h, z, font, c = 'ink') { const n = t(s, x, y, w, z, c, font); n.y = y + (h - n.height) / 2; return n; }
 const made = []; for (const [k, s] of D.pages.entries()) { const no = FROM + k + 1, two = String(no).padStart(2, '0'); f = figma.createFrame(); f.name = two + ' ' + (s.title || s.kind).replace(/\n/g, ' '); f.resize(1920, 1080); f.clipsContent = true; f.fills = S('paper'); page.appendChild(f); if (s.kind !== 'cover') { const lim = s.kind === 'limits'; box(0, 0, 1920, 8, lim ? 'soft' : 'main', 0, null, 'Top bar'); if (s.kind !== 'part') { const c = caps(s.label, L, 54, 1400, lim ? 'soft' : 'main'); if (s.links) { c.textAutoResize = 'WIDTH_AND_HEIGHT'; link(s.links, L + c.width + 40, 54, Math.max(400, 1400 - c.width)); } t(s.title, L, 82, 1500, 50, 'ink', E); setLogo(1618, 40); } } await KIND[s.kind](s);
   for (const n of f.children.filter(n => n.type === 'TEXT' && !n.characters.trim())) n.remove();
-  if (s.kind !== 'cover') { const bottom = Math.max(...f.children.filter(n => !/^(Top bar|Ground of the list)$/.test(n.name)).map(n => n.y + n.height)), H = Math.max(1080, Math.ceil(bottom + 92)); if (H > 1080) f.resizeWithoutConstraints(1920, H); const y = H - 62; rule(L, y, W); const a = D.author || {}, n = t(a.name || '<Name>', L, y + 14, 400, 18, 'main', B); n.textAutoResize = 'WIDTH_AND_HEIGHT'; box(n.x + n.width + 16, y + 18, 1, 18, 'line'); const d = t(a.department || '<Department>', n.x + n.width + 33, y + 14, 420, 18, 'ink', B); d.name = 'Department'; t(D.classification || '<Company> Confidential', 660, y + 14, 600, 18, 'soft', R, 'CENTER').name = 'Classification'; t(two, 1748, y + 14, 100, 18, 'soft', R, 'RIGHT').name = 'Page number'; } made.push([f.id, f.name, f.height]); }
+  if (s.kind !== 'cover') { const bottom = Math.max(...f.children.filter(n => !/^(Top bar|Ground of the list)$/.test(n.name)).map(n => n.y + n.height)), H = Math.max(1080, Math.ceil(bottom + 92)); if (H > 1080) f.resizeWithoutConstraints(1920, H); const y = H - 62; rule(L, y, W); const a = D.author || {}, n = t(a.name || '<Name>', L, y + 14, 400, 18, 'main', B); n.textAutoResize = 'WIDTH_AND_HEIGHT'; box(n.x + n.width + 16, y + 18, 1, 18, 'line'); const d = t(a.department || '<Department>', n.x + n.width + 33, y + 14, 420, 18, 'ink', B); d.name = 'Department'; t(D.classification || '<Company> Confidential', 660, y + 14, 600, 18, 'soft', R, 'CENTER').name = 'Classification'; t(two, 1748, y + 14, 100, 18, 'soft', R, 'RIGHT').name = 'Page number'; } if (D.watermark !== false) { const m = t('xnm', 1808, f.height - 20, 40, 11, s.kind === 'cover' ? 'paper' : 'soft', R, 'RIGHT'); m.opacity = .45; m.name = 'Mark'; } made.push([f.id, f.name, f.height]); }
 { const F = page.children.filter(n => n.type === 'FRAME' && /^\d\d+ /.test(n.name)).sort((a, b) => parseInt(a.name) - parseInt(b.name)); let y = 0; for (let i = 0; i < F.length; i += 4) { const r = F.slice(i, i + 4); r.forEach((n, k) => { n.x = k * 2020; n.y = y; }); y += Math.max(...r.map(n => n.height)) + 160; } }
 return {page: page.id, made, no_picture: blank};
 

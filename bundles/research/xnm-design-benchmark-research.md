@@ -954,6 +954,7 @@ TYPES = {"image/png": b"\x89PNG", "image/jpeg": b"\xff\xd8", "image/gif": b"GIF8
 
 class Wrong(Exception):
     pass
+MARK = 'body::after{content:"xnm";content:"xnm" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.45;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
 
 
 def picture(path):
@@ -1421,7 +1422,7 @@ def build(b):
     legend = " ".join('<span class="small" style="--c:%s;white-space:nowrap"><span class="kind">%s</span> %s</span>' % (c, s, esc(say(t))) for k, (t, s, c) in KINDS.items() if any(a["kind"] == k for a in b["annotations"]))
     bar = '<div class="top"><div><label><input type="checkbox" id="notes" checked> %s</label><fieldset><legend>%s</legend>%s</fieldset>%s</div></div>' % (esc(say("Notes on the pictures")), esc(say("Products")), "".join('<label><input type="checkbox" name="product" value="%s" checked> %s</label>' % (esc(p["id"]), esc(p["name"])) for p in b["products"]), legend)
     return "<!DOCTYPE html><html lang=\"%s\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>%s</title><style>%s</style></head><body><header class=\"page\"><div><h1>%s</h1><p class=\"lead\">%s</p><p class=\"soft\">%s</p></div></header>%s<main>%s<p class=\"small soft\" style=\"padding:24px 0 48px\">%s</p></main><dialog aria-label=\"Picture\"><div class=\"bar\"><span class=\"name\"></span><button type=\"button\">%s</button></div><div class=\"big\"></div></dialog><script>%s</script></body></html>" % (
-        esc(b.get("language", "en")), esc(b["title"]), CSS, esc(b["title"]), esc(b["objective"]), esc(" · ".join(x for x in (b.get("date"), ", ".join(p["name"] for p in b["products"]), b.get("scope")) if x)), bar, "".join(parts),
+        esc(b.get("language", "en")), esc(b["title"]), CSS + (MARK if b.get("watermark", True) else ""), esc(b["title"]), esc(b["objective"]), esc(" · ".join(x for x in (b.get("date"), ", ".join(p["name"] for p in b["products"]), b.get("scope")) if x)), bar, "".join(parts),
         esc(b.get("use") or say("Pictures of products of others are shown for comparison, with their source. For internal use; check the rights before it is published.")), esc(say("Close")), JS)
 
 
