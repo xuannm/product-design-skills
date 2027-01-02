@@ -57,7 +57,7 @@ OUTLINES = {
     "plan": ("a plan of a study, a roadmap, a strategy", [("overview", "Overview", "", "what is decided at the end, and why now", ["facts"]), ("figures", "At a glance", "", "what is known today", ["charts"]), ("problems", "Questions", "", "what we do not know yet", ["cards"]), ("detail-1", "How", "Detail", "the way, step by step", ["facts"])] + BACK[:1] + BACK[2:]),
     "status": ("where a project stands", FRONT + [("detail-1", "First blocker", "Detail", "what holds the most up, as a sentence", ["text"])] + BACK),
 }
-MARK = 'body::after{content:"xnm";content:"xnm" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.45;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
+MARK = 'body::after{content:"XNM";content:"XNM" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.28;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
 
 
 class Wrong(Exception):

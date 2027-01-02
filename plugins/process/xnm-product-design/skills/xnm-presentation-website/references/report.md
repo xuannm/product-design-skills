@@ -51,7 +51,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | `languages`, `labels` | Codes, the language of the document first: `["en", "vi"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
 | `device` | What the screens run on: `phone`, `tablet`, `laptop`, `monitor`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture, a bar with the time above a phone's picture in the colour of the picture (none where the picture is a whole screen already), and covers nothing of it; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
-| `watermark` | `false` leaves out the small pale `xnm` in the corner at the bottom. Say so to a user who sends the page to customers or has rules for its own look |
+| `watermark` | `false` leaves out the small pale `XNM` in the corner at the bottom. Say so to a user who sends the page to customers or has rules for its own look |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 

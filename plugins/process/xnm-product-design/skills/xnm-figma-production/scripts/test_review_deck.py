@@ -62,6 +62,8 @@ class Deck(unittest.TestCase):
         self.assertIn("!i ? 'head'", JS)
         self.assertEqual(JS.count("f.fills = S('main')"), 1)                    # only the cover is filled with the main colour
         self.assertIn("'<Company> Confidential'", JS)
+        self.assertIn("signOf(q, q.tone", JS)                                   # good and bad are told apart by a sign too, not by colour alone
+        self.assertIn("{signs: false}", JS)                                     # a level of a finding is no good or bad
 
     def test_call(self):
         with tempfile.TemporaryDirectory() as t:

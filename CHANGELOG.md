@@ -4,9 +4,10 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Unreleased
 
+- **Good, bad and not decided have a sign on slides,** not colour alone: tick, cross and "!" beside the word, in boxes, tables and before and after.
 - **Decks are looked over by a script:** `deck_look.js` names texts that touch, leave their box or are covered, places nobody filled in and wrong page numbers.
 - **Comments in a Figma file are read without being asked,** each time the talk comes back to a deck: `figma_comments.py` tells new from old and keeps one line for each, `deck_look.js` says what stands at the pin.
-- **A small pale `xnm`** in the corner at the bottom right of decks, document pages, flow pages, HTML reports, presentations and boards. `"watermark": false` leaves it out. Never on a prototype.
+- **A small pale `XNM`** in the corner at the bottom right of decks, document pages, flow pages, HTML reports, presentations and boards. `"watermark": false` leaves it out. Never on a prototype.
 
 ## 1.12.1 (2027-01-02)
 

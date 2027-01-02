@@ -22,7 +22,7 @@ BASIS = ("research", "data", "complaint", "assumed")
 KINDS = {"phone": (390, 780), "tablet": (820, 1100), "desktop": (1280, 800), "wide": (1280, 720)}
 TYPES = {".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".mp4": "video/mp4", ".webm": "video/webm", ".woff2": "font/woff2", ".vtt": "text/vtt"}
 BRAND = {"accent": "#2447d8", "ink": "#12151c", "paper": "#ffffff", "band": "#12151c", "on_band": "#ffffff"}
-MARK = 'body::after{content:"xnm";content:"xnm" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.45;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
+MARK = 'body::after{content:"XNM";content:"XNM" / "";position:fixed;right:6px;bottom:2px;z-index:40;font:9px/1 system-ui,sans-serif;letter-spacing:.1em;color:#6b7280;opacity:.28;pointer-events:none}'     # small mark of the library in the corner; "watermark": false in the file leaves it out
 
 
 class Wrong(Exception):

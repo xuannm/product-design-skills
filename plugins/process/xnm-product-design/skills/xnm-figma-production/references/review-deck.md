@@ -58,7 +58,7 @@ Which form for a finding: a rule is missing → `screen` with `gap` · one step 
 | Faces | titles and large numbers in a serif (Source Serif 4), all else in a plain face (Be Vietnam Pro); both carry Vietnamese accents. Page title 50 semibold, cover 134 medium, text 20 regular, heads medium |
 | Main colour | the cover, the bar on top, labels, large numbers, arrows, the proposal. **Nowhere else:** grounds, lines and tables are neutral grey |
 | Marks | frames and numbers on a screen in one colour the screen does not use (pink), the same beside the text |
-| Red, green, amber | only for what they mean |
+| Red, green, amber | only for what they mean, and **never colour alone: a sign stands beside it**, a tick for good, a cross for bad, "!" for not decided. The script sets tick and cross by `tone`; `"sign"` (`good`, `bad`, `ask`, or `false` for none) sets another |
 | Table | dark head with white letters, lines between columns and around the whole, light stripes. **A row coloured for its meaning: no stripes** |
 | Screens | whole, all about equally wide, the place marked; a part cut out stands beside its screen and not much larger than in it |
 | Foot | name and department, "`<Company>` Confidential", page number. Title and version only on the cover |
@@ -70,9 +70,9 @@ A light colour of the year serves as `second`, its deep version as `main`: white
 Does the team have one, or a deck it likes: read its main colour, faces, logo and the mark in its foot, and set `colors`, `fonts`, `logo` and `classification`; the layout stays. Logo: upload both pictures (coloured, white) into the target file and give their hashes: `"logo": {"color": "...", "white": "..."}`. These values belong to the team's file and are written nowhere else.
 
 ## Form of the file
-`name` (of the Figma page), `author` (`name`, `department`), `classification`, `watermark` (`false`: without the small `xnm` in the corner), `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
+`name` (of the Figma page), `author` (`name`, `department`), `classification`, `watermark` (`false`: without the small `XNM` in the corner), `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
 
-Parts of `side`: `gap`, `steps` (`tone` `bad` or `next`), `list`, `note`, `table`, `part`. Sketches of an idea: `change` (words or a `node` each), `flow`, `bars`. `links` is a list of `{"text", "url"}`; in a design file the address of a frame is `https://www.figma.com/design/<key>/?node-id=<id with a hyphen>`. In `contrast`, `a` and `b` are `{"text", "from": {"text", "url"}}`. A cell is text, `{"links"}` or `{"text", "tone", "strong", "strike"}`; `bad` in a table names the rows that are coloured, from 0.
+Parts of `side`: `gap`, `steps` (`tone` `bad` or `next`), `list`, `note`, `table`, `part`. Sketches of an idea: `change` (words or a `node` each), `flow`, `bars`. `links` is a list of `{"text", "url"}`; in a design file the address of a frame is `https://www.figma.com/design/<key>/?node-id=<id with a hyphen>`. In `contrast`, `a` and `b` are `{"text", "from": {"text", "url"}}`. A cell is text, `{"links"}` or `{"text", "tone", "sign", "strong", "strike"}`; `bad` in a table names the rows that are coloured, from 0.
 
 ---
 

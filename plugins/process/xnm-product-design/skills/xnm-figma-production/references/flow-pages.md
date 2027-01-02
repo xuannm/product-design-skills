@@ -83,7 +83,7 @@ python scripts/flows.py build flows.json --out parts/
 | Field | Holds |
 |---|---|
 | `name`, `title`, `goal`, `version`, `date`, `remark` | name of the topic, headline, and what stands in the foot of every page. Say in `remark` if it is a proposal or invented |
-| `watermark` | `false` leaves out the small pale `xnm` in the corner of each page |
+| `watermark` | `false` leaves out the small pale `XNM` in the corner of each page |
 | `author`, `approved`, `status` | for the cover. Nobody has approved it: leave `approved` out, the cover says so |
 | `history` | written by the script, see below |
 | `device` | `w`, `h` of the screens. Wider than high: wide columns |

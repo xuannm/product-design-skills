@@ -8,7 +8,7 @@ NODE = shutil.which("node")
 STAND_IN = """
 const fs = require('fs'), [code, data] = [fs.readFileSync(process.argv[2], 'utf8'), JSON.parse(fs.readFileSync(process.argv[3], 'utf8'))];
 const all = {}, box = (x, y, width, height) => ({x, y, width, height}); let no = 0;
-const layer = ([type, name, x, y, w, h, filled, kids]) => { const n = {id: '1:' + ++no, type, name: type === 'TEXT' && data.names && data.names[name] || name, characters: name, visible: true, opacity: 1, width: w, height: h, fills: filled ? [{type: 'SOLID'}] : [], absoluteBoundingBox: box(x, y, w, h), absoluteRenderBounds: box(x, y, w, h)}; if (type !== 'TEXT') n.children = (kids || []).map(layer); (n.children || []).forEach(c => { c.parent = n; }); all[n.id] = n; return n; };
+const layer = ([type, name, x, y, w, h, filled, kids]) => { const n = {id: '1:' + ++no, type, clipsContent: /clips/.test(name), name: type === 'TEXT' && data.names && data.names[name] || name, characters: name, visible: true, opacity: 1, width: w, height: h, fills: filled ? [{type: 'SOLID'}] : [], absoluteBoundingBox: box(x, y, w, h), absoluteRenderBounds: box(x, y, w, h)}; if (type !== 'TEXT') n.children = (kids || []).map(layer); (n.children || []).forEach(c => { c.parent = n; }); all[n.id] = n; return n; };
 const page = {id: '0:1', type: 'PAGE', children: data.pages.map(p => layer(['FRAME', p.name, 0, 0, 1920, 1080, 1, p.kids]))}; all['0:1'] = page; page.children.forEach(c => { c.parent = page; });
 const figma = {currentPage: page, getNodeByIdAsync: async i => all[i] || null, setCurrentPageAsync: async () => {}};
 const run = new (Object.getPrototypeOf(async () => {}).constructor)('figma', code.replace(/\\/\\*LOOK\\*\\/\\{.*?\\};/, JSON.stringify(data.look) + ';'));
@@ -43,6 +43,12 @@ class Look(unittest.TestCase):
             self.assertEqual(self.codes(layer), [code], layer)
         self.assertEqual(self.codes(["TEXT", "<Name>", 72, 700, 90, 20], template=True), [])
         self.assertEqual(self.codes(names={"5": "Page number"}, name="06 A page"), ["LOOK-06"])
+
+    def test_a_text_cut_by_its_group(self):
+        kid = lambda y: [["TEXT", "Mainstream", 820, y, 120, 24]]
+        self.assertEqual(self.codes(["FRAME", "Body clips", 800, 200, 600, 400, 0, kid(588)]), ["LOOK-02"])
+        self.assertEqual(self.codes(["FRAME", "Body clips", 800, 200, 600, 400, 0, kid(570)]), [])
+        self.assertEqual(self.codes(["FRAME", "Body", 800, 200, 600, 400, 0, kid(588)]), [])
 
     def test_copied_screens_are_not_judged(self):
         self.assertEqual(self.codes(["FRAME", "Screen", 800, 200, 600, 400, 1, [["TEXT", "a", 820, 220, 80, 20], ["TEXT", "b", 830, 225, 80, 20]]]), [])

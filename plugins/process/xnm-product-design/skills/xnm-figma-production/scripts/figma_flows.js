@@ -127,7 +127,7 @@ if (JOB.screens) { let s = shelf.children.find(n => n.type === 'SECTION' && n.na
   s.resizeWithoutConstraints(4240, y + tall + 120); }
 known();
 for (const q of JOB.pages ? D.pages : []) await leaf(q);
-if (D.watermark !== false && JOB.pages) for (const [, id] of made) { const f = await figma.getNodeByIdAsync(id); if (f.type !== 'FRAME') continue; const m = figma.createText(); m.fontName = {family: FAM, style: R}; m.fontSize = 11; m.characters = 'xnm'; m.name = 'Mark'; m.fills = [C('soft')]; m.opacity = .45; put(m, f, 1848 - m.width, f.height - 20); }     // small mark of the library; "watermark": false leaves it out
+if (D.watermark !== false && JOB.pages) for (const [, id] of made) { const f = await figma.getNodeByIdAsync(id); if (f.type !== 'FRAME') continue; const m = figma.createText(); m.fontName = {family: FAM, style: R}; m.fontSize = 11; m.characters = 'XNM'; m.name = 'Mark'; m.fills = [C('soft')]; m.opacity = .28; put(m, f, 1848 - m.width, f.height - 20); }     // small mark of the library; "watermark": false leaves it out
 // links between the pages, once all of them stand: a layer called "To page 7" leads there
 if (JOB.last) { const at = {}; for (const f of page.children) at[parseInt(f.name)] = f.id; for (const n of page.findAll(z => z.name.startsWith('To page '))) if (at[n.name.slice(8)]) link(n, at[n.name.slice(8)]); }
 for (const [t, id] of late) await t.setTextStyleIdAsync(id);
