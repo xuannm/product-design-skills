@@ -2,7 +2,9 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added, or renamed or removed with a replacement that is named here, the first when something goes without a replacement or your files can no longer be read.
 
-## Unreleased
+## 1.13.0 (2027-01-02)
+
+Review decks say more at a glance: before and after, charts, what to correct first. Comments and faults of layout are found by scripts.
 
 - **Review decks have three new pages:** the screen before and after, large and numbered; evidence in six kinds of charts; what to correct first, placed by what can be seen in the design and without days or people.
 - **Screens stand in the frame of their device:** display, phone, tablet, laptop, monitor, browser.
@@ -11,6 +13,7 @@ Versions have three numbers: the last for corrections, the middle when something
 - **Decks are looked over by a script:** `deck_look.js` names texts that touch, leave their box or are covered, places nobody filled in and wrong page numbers.
 - **Comments in a Figma file are read without being asked,** each time the talk comes back to a deck: `figma_comments.py` tells new from old and keeps one line for each, `deck_look.js` says what stands at the pin.
 - **A small pale `XNM`** in the corner at the bottom right of decks, document pages, flow pages, HTML reports, presentations and boards. `"watermark": false` leaves it out. Never on a prototype.
+- **Not measured:** checked for form, and the pages were built and looked at once in Figma; no comparison with an AI model was made.
 
 ## 1.12.1 (2027-01-02)
 
