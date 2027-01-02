@@ -24,7 +24,8 @@ Research, strategy, roadmap, benchmark, review, in Figma, PowerPoint or any othe
 | Main colour `#0A6E78`, light one `#85CED1` | cover, bar on top, label, large numbers, and **the one thing a chart points out; everything else in it is grey** `#A9B2BE` |
 | Neutral | text `#1F2632`, second text `#5B6573`, grounds `#F4F5F7`, lines `#DDE1E7`, head of a table `#2B3442` with white letters |
 | Marks on a screen | `#DB2777` |
-| Good, bad, not decided | a tick, a cross, "!" in a filled circle beside the word, in green, red, amber: told apart without seeing colour, also in print |
+| Levels (critical, major, minor) | a shape and a colour each, the same on every page: red octagon, amber triangle, light round; what a level means is said once |
+| Good, bad, not decided | a tick, a cross, "?" in a filled circle beside the word, in green, red, amber: told apart without seeing colour, also in print |
 | Cover | filled with the main colour, thin rings on the right with one large number if there is one, title 124, cards for author and approver with name, role, department, and the mark of confidence |
 | Page | bar 8 high, label in spaced capitals 20, title 50 semibold, 72 free at each side, logo at the top right |
 | Foot | a thin line, name and department, "`<Company>` Confidential", source, page number in two digits |

@@ -4,7 +4,10 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Unreleased
 
-- **Good, bad and not decided have a sign on slides,** not colour alone: tick, cross and "!" beside the word, in boxes, tables and before and after.
+- **Review decks have three new pages:** the screen before and after, large and numbered; evidence in six kinds of charts; what to correct first, placed by what can be seen in the design and without days or people.
+- **Screens stand in the frame of their device:** display, phone, tablet, laptop, monitor, browser.
+- **Critical, major and minor have a shape and a colour each,** the same on every page, and their meaning is said once.
+- **Good, bad and not decided have a sign on slides,** not colour alone: tick, cross and "?" beside the word, in boxes, tables and before and after.
 - **Decks are looked over by a script:** `deck_look.js` names texts that touch, leave their box or are covered, places nobody filled in and wrong page numbers.
 - **Comments in a Figma file are read without being asked,** each time the talk comes back to a deck: `figma_comments.py` tells new from old and keeps one line for each, `deck_look.js` says what stands at the pin.
 - **A small pale `XNM`** in the corner at the bottom right of decks, document pages, flow pages, HTML reports, presentations and boards. `"watermark": false` leaves it out. Never on a prototype.

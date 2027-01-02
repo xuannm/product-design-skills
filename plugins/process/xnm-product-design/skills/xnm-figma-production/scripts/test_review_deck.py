@@ -1,5 +1,5 @@
 """Tests of review_deck.py. Run: python test_review_deck.py"""
-import copy, json, pathlib, subprocess, sys, tempfile, unittest
+import copy, json, pathlib, re, subprocess, sys, tempfile, unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -35,7 +35,8 @@ class Deck(unittest.TestCase):
                              (lambda: self.p["questions"]["groups"][0]["rows"][0].__setitem__(1, ""), "DECK-08"), (lambda: self.p["overview"]["screen"].pop("node"), "DECK-09"),
                              (lambda: self.d["pages"].insert(3, copy.deepcopy(self.p["overview"])), "DECK-10"),
                              (lambda: self.p["table"].pop("links"), "DECK-11"), (lambda: self.p["contrast"]["rows"][0].update(a="Says this"), "DECK-11"), (lambda: self.p["list"]["table"]["rows"][0].__setitem__(3, "the loans page"), "DECK-11"),
-                             (lambda: self.p["list"]["table"]["rows"][0].__setitem__(2, "Frame 6836:11809"), "DECK-05")):
+                             (lambda: self.p["list"]["table"]["rows"][0].__setitem__(2, "Frame 6836:11809"), "DECK-05"),
+                             (lambda: self.p["table"].pop("level"), "DECK-12"), (lambda: self.p["priority"]["items"][0].update(column=4), "DECK-13"), (lambda: self.p["charts"]["items"][0].pop("source"), "DECK-14"), (lambda: self.p["beforeafter"]["after"].pop("node"), "DECK-09")):
             self.setUp()
             change()
             self.assertIn(code, codes(self.d))
@@ -47,6 +48,11 @@ class Deck(unittest.TestCase):
     def test_wrong_files(self):
         for bad in ({}, {"name": "x", "pages": []}, {"name": "x", "pages": [{"kind": "poster"}]}, {"name": "x", "pages": [{"kind": "cover"}]}):
             self.assertRaises(r.Wrong, r.valid, bad)
+        for change in (lambda: self.p["charts"]["items"][0].update(chart="pie"), lambda: self.p["charts"]["items"][0]["items"][0]["values"].pop(), lambda: self.d.update(device="watch")):
+            self.setUp()
+            change()
+            self.assertRaises(r.Wrong, r.valid, self.d)
+        self.setUp()
         self.p["table"]["table"]["rows"][0].pop()
         self.assertRaises(r.Wrong, r.valid, self.d)
 
@@ -57,7 +63,16 @@ class Deck(unittest.TestCase):
         self.assertTrue(all(len(m) <= r.SIZE and "/*DECK*/" not in m for m in made))
         self.assertEqual(sum(m.count('"kind":"cover"') for m in made), 6)
 
+    def test_a_part_carries_charts_only_when_it_has_some(self):
+        self.d["pages"] = [p for p in self.d["pages"] if p["kind"] != "charts"]
+        self.assertTrue(all("const CHART = {};" in m for m in r.parts(self.d)))
+        self.d["pages"] = [self.p["cover"], self.p["charts"]]
+        self.assertIn("heat(q, x, y, w, h)", r.parts(self.d)[0])
+
     def test_look(self):
+        for k in r.CHARTS:
+            self.assertRegex(JS, r"\n  %s\(q, x, y, w, h\) \{" % k)
+        self.assertEqual(len(set(re.findall(r"\['(\w+)', '\w+', '<", JS))), 3)           # three levels, three colours, three shapes
         self.assertIn("i % 2 || (tb.bad || []).length ? 'paper'", JS)           # no stripes where a colour already has a meaning
         self.assertIn("!i ? 'head'", JS)
         self.assertEqual(JS.count("f.fills = S('main')"), 1)                    # only the cover is filled with the main colour
