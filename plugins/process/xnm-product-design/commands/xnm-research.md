@@ -1,11 +1,11 @@
 ---
 description: "Research a topic in full: how others do it, what users say, rules, what we know, and what to do."
-argument-hint: "[topic · product · market · what it is to decide]"
+argument-hint: "[topic* · product · market · what it is to decide]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: topic · product · market · what it is to decide. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: topic* · product · market · what it is to decide. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm`: a full research, no design. Work that belongs whole to one field: the entry skill of that field first.
 

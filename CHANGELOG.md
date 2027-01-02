@@ -2,6 +2,10 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added, or renamed or removed with a replacement that is named here, the first when something goes without a replacement or your files can no longer be read.
 
+## 1.12.1 (2027-01-02)
+
+- Each command marks with * what it cannot do without, also in the hint behind its name; the form asks for it before the skill is loaded.
+
 ## 1.12.0 (2027-01-01)
 
 The menu follows the work of a design team, and a topic is led to its released documents and beyond.

@@ -10,22 +10,22 @@ Generated from the commands of the plugin. Read this in an app without commands 
 
 | Number | Job | Gives | Needs |
 |---|---|---|---|
-| 1 | research | Research a topic in full: how others do it, what users say, rules, what we know, and what to do. | topic · product · market · what it is to decide |
-| 2 | benchmark | Collect pictures and documents on how others do one thing, or compare them side by side. | subject · makers or products · markets · collect or compare |
-| 3 | build from concept | Build the design system and all screens from an agreed concept. | concept · flows or screens wanted · present library |
-| 4 | compare designs | Compare designs, or make three ways and plan how to test them. | designs or task · what matters most |
-| 5 | continue topic | Go on with a topic: comments, feedback, or the next version. | topic card or design link · feedback or next step |
-| 6 | prepare presentation | Prepare a presentation to align with other teams and decide. | topic or design link · who will be there · what they decide |
-| 7 | review | Review a design: work a member handed in, or the whole product with ideas to improve. | design link · a member's work or the whole product · task it was made for |
-| 8 | feedback | Answer feedback from customers or other teams: solve it, or push back with reasons. | feedback to answer · product or design link |
-| 9 | read technical documents | Read technical documents: what the design has to do, and what to ask the engineers. | technical document · feature it is for |
-| 10 | write design documents | Make the official UX and UI documents of an agreed design, ready to release. | design link · UX, UI or both · who it is for |
-| 11 | fix issues | Correct issues, one or a long list, in designs and released documents, and show what changed. | issues · design link · released document |
-| 12 | change request | Answer a change request, see what it touches, and carry it out. | request · design link · products it holds for |
-| 13 | prepare baseline | Check what is ready for a baseline, decide what goes in, freeze it and write what changed. | design link · date · what was promised |
-| 14 | uat | Test software against the design, and turn videos, photos or notes into a report. | build or test recordings · design link |
-| 15 | plan team work | Plan the work of the design team for a month or a quarter, or tell its state. | period · list of work · who is there |
-| 16 | manage design system | Look after the design system: wrong use, doubles, gaps, what a change touches. | library link · what is wrong or to change |
+| 1 | research | Research a topic in full: how others do it, what users say, rules, what we know, and what to do. | topic* · product · market · what it is to decide |
+| 2 | benchmark | Collect pictures and documents on how others do one thing, or compare them side by side. | subject* · makers or products · markets · collect or compare |
+| 3 | build from concept | Build the design system and all screens from an agreed concept. | concept* · flows or screens wanted · present library |
+| 4 | compare designs | Compare designs, or make three ways and plan how to test them. | designs or task* · what matters most |
+| 5 | continue topic | Go on with a topic: comments, feedback, or the next version. | topic card or design link* · feedback or next step |
+| 6 | prepare presentation | Prepare a presentation to align with other teams and decide. | topic or design link* · who will be there · what they decide |
+| 7 | review | Review a design: work a member handed in, or the whole product with ideas to improve. | design link* · a member's work or the whole product · task it was made for |
+| 8 | feedback | Answer feedback from customers or other teams: solve it, or push back with reasons. | feedback to answer* · product or design link |
+| 9 | read technical documents | Read technical documents: what the design has to do, and what to ask the engineers. | technical document* · feature it is for |
+| 10 | write design documents | Make the official UX and UI documents of an agreed design, ready to release. | design link* · UX, UI or both · who it is for |
+| 11 | fix issues | Correct issues, one or a long list, in designs and released documents, and show what changed. | issues* · design link · released document |
+| 12 | change request | Answer a change request, see what it touches, and carry it out. | request* · design link · products it holds for |
+| 13 | prepare baseline | Check what is ready for a baseline, decide what goes in, freeze it and write what changed. | design link* · date · what was promised |
+| 14 | uat | Test software against the design, and turn videos, photos or notes into a report. | build or test recordings · design link* |
+| 15 | plan team work | Plan the work of the design team for a month or a quarter, or tell its state. | period · list of work* · who is there |
+| 16 | manage design system | Look after the design system: wrong use, doubles, gaps, what a change touches. | library link · what is wrong or to change* |
 
 ## 1 Research
 Use the skill `xnm`: a full research, no design. Work that belongs whole to one field: the entry skill of that field first.

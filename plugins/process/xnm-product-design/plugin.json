@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xnm-product-design",
-  "version": "1.12.0",
+  "version": "1.12.1",
   "description": "A design partner from the first question to the handover. Say what you need in your own words; the fitting skills are chosen, every finding shows its evidence, and you decide. Research, strategy, business analysis, flows, interface and visual design, design systems, product texts, prototypes, Figma, accessibility, specification and review. Adds knowledge of fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, privacy and law only when needed.",
   "author": {
     "name": "xuannm",

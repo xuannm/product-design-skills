@@ -1,11 +1,11 @@
 ---
 description: "Review a design: work a member handed in, or the whole product with ideas to improve."
-argument-hint: "[design link · a member's work or the whole product · task it was made for]"
+argument-hint: "[design link* · a member's work or the whole product · task it was made for]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: design link · a member's work or the whole product · task it was made for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: design link* · a member's work or the whole product · task it was made for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm`: a review, begun with the forms of its `references/review-intake.md`. Work that belongs whole to one field: the entry skill of that field first.
 

@@ -1,11 +1,11 @@
 ---
 description: "Make the official UX and UI documents of an agreed design, ready to release."
-argument-hint: "[design link · UX, UI or both · who it is for]"
+argument-hint: "[design link* · UX, UI or both · who it is for]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: design link · UX, UI or both · who it is for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: design link* · UX, UI or both · who it is for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-spec-writer`, page `references/official-documents.md`. Work that belongs whole to one field: the entry skill of that field first.
 

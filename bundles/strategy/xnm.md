@@ -528,7 +528,7 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 ## Help with a form
 For `help` after this entry or one of its commands, and whenever a command is called with a part of its "Needs" missing:
 1. Only for `help`: two or three lines in the user's language: what it gives, when to take it, one example to send. For the entry: the short menu.
-2. **A form with one field for each part under "Needs" that is missing,** with `AskUserQuestion`, in the first reply, all in one round, named as they stand there. What the request, its files or the conversation already hold is not asked again: two of three given, one field. A text field for a link (the design file, a document, a page) or a sentence; choices to click for what has a few answers. Each field says what goes in; the one the command cannot do without is marked, the others may stay empty. Links go into the field; files are attached in the chat: say so once.
+2. **A form with one field for each part under "Needs" that is missing,** with `AskUserQuestion`, in the first reply, all in one round and before the skill the command names is loaded (a form that stands on a skill page is read first), named as they stand there. What the request, its files or the conversation already hold is not asked again: two of three given, one field. A text field for a link (the design file, a document, a page) or a sentence; choices to click for what has a few answers. Each field says what goes in; a part with * under "Needs" is one the command cannot do without: its field is marked as required, the others may stay empty. Links go into the field; files are attached in the chat: say so once.
 3. **Nothing typed after the command:** the same form at once, without the lines of point 1. Nothing missing: no form, begin. A command with a form of its own, such as a review, puts these fields into that form instead of showing two. "You choose" or "no questions": begin, and say what was assumed.
 4. The answer comes back: begin the command with it, without a second form for the same things. Closed, or the marked field left empty: say in a line what is missing, and stop.
 
@@ -668,22 +668,22 @@ Generated from the commands of the plugin. Read this in an app without commands 
 
 | Number | Job | Gives | Needs |
 |---|---|---|---|
-| 1 | research | Research a topic in full: how others do it, what users say, rules, what we know, and what to do. | topic · product · market · what it is to decide |
-| 2 | benchmark | Collect pictures and documents on how others do one thing, or compare them side by side. | subject · makers or products · markets · collect or compare |
-| 3 | build from concept | Build the design system and all screens from an agreed concept. | concept · flows or screens wanted · present library |
-| 4 | compare designs | Compare designs, or make three ways and plan how to test them. | designs or task · what matters most |
-| 5 | continue topic | Go on with a topic: comments, feedback, or the next version. | topic card or design link · feedback or next step |
-| 6 | prepare presentation | Prepare a presentation to align with other teams and decide. | topic or design link · who will be there · what they decide |
-| 7 | review | Review a design: work a member handed in, or the whole product with ideas to improve. | design link · a member's work or the whole product · task it was made for |
-| 8 | feedback | Answer feedback from customers or other teams: solve it, or push back with reasons. | feedback to answer · product or design link |
-| 9 | read technical documents | Read technical documents: what the design has to do, and what to ask the engineers. | technical document · feature it is for |
-| 10 | write design documents | Make the official UX and UI documents of an agreed design, ready to release. | design link · UX, UI or both · who it is for |
-| 11 | fix issues | Correct issues, one or a long list, in designs and released documents, and show what changed. | issues · design link · released document |
-| 12 | change request | Answer a change request, see what it touches, and carry it out. | request · design link · products it holds for |
-| 13 | prepare baseline | Check what is ready for a baseline, decide what goes in, freeze it and write what changed. | design link · date · what was promised |
-| 14 | uat | Test software against the design, and turn videos, photos or notes into a report. | build or test recordings · design link |
-| 15 | plan team work | Plan the work of the design team for a month or a quarter, or tell its state. | period · list of work · who is there |
-| 16 | manage design system | Look after the design system: wrong use, doubles, gaps, what a change touches. | library link · what is wrong or to change |
+| 1 | research | Research a topic in full: how others do it, what users say, rules, what we know, and what to do. | topic* · product · market · what it is to decide |
+| 2 | benchmark | Collect pictures and documents on how others do one thing, or compare them side by side. | subject* · makers or products · markets · collect or compare |
+| 3 | build from concept | Build the design system and all screens from an agreed concept. | concept* · flows or screens wanted · present library |
+| 4 | compare designs | Compare designs, or make three ways and plan how to test them. | designs or task* · what matters most |
+| 5 | continue topic | Go on with a topic: comments, feedback, or the next version. | topic card or design link* · feedback or next step |
+| 6 | prepare presentation | Prepare a presentation to align with other teams and decide. | topic or design link* · who will be there · what they decide |
+| 7 | review | Review a design: work a member handed in, or the whole product with ideas to improve. | design link* · a member's work or the whole product · task it was made for |
+| 8 | feedback | Answer feedback from customers or other teams: solve it, or push back with reasons. | feedback to answer* · product or design link |
+| 9 | read technical documents | Read technical documents: what the design has to do, and what to ask the engineers. | technical document* · feature it is for |
+| 10 | write design documents | Make the official UX and UI documents of an agreed design, ready to release. | design link* · UX, UI or both · who it is for |
+| 11 | fix issues | Correct issues, one or a long list, in designs and released documents, and show what changed. | issues* · design link · released document |
+| 12 | change request | Answer a change request, see what it touches, and carry it out. | request* · design link · products it holds for |
+| 13 | prepare baseline | Check what is ready for a baseline, decide what goes in, freeze it and write what changed. | design link* · date · what was promised |
+| 14 | uat | Test software against the design, and turn videos, photos or notes into a report. | build or test recordings · design link* |
+| 15 | plan team work | Plan the work of the design team for a month or a quarter, or tell its state. | period · list of work* · who is there |
+| 16 | manage design system | Look after the design system: wrong use, doubles, gaps, what a change touches. | library link · what is wrong or to change* |
 
 ## 1 Research
 Use the skill `xnm`: a full research, no design. Work that belongs whole to one field: the entry skill of that field first.

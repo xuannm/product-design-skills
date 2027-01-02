@@ -1,11 +1,11 @@
 ---
 description: "Test software against the design, and turn videos, photos or notes into a report."
-argument-hint: "[build or test recordings · design link]"
+argument-hint: "[build or test recordings · design link*]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: build or test recordings · design link. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: build or test recordings · design link*. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-build-parity`, page `references/uat.md`. Work that belongs whole to one field: the entry skill of that field first.
 

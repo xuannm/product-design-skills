@@ -1,11 +1,11 @@
 ---
 description: "Answer feedback from customers or other teams: solve it, or push back with reasons."
-argument-hint: "[feedback to answer · product or design link]"
+argument-hint: "[feedback to answer* · product or design link]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: feedback to answer · product or design link. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: feedback to answer* · product or design link. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-requirements-analysis`, page `references/customer-requests.md`. Work that belongs whole to one field: the entry skill of that field first.
 

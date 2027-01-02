@@ -26,7 +26,7 @@ def description(text):
 
 def needs(name):
     found = re.search(r"(?m)^Needs: (.*?)\. A part missing", COMMANDS[name])
-    return found.group(1).split(" · ") if found else []
+    return found.group(1).replace("*", "").split(" · ") if found else []
 
 
 def stored():
@@ -66,7 +66,7 @@ def check():
             continue
         wrong += ["%s: no part %r in Needs" % (c["command"], p) for p in c["has"] if p not in needs(c["command"])]
         hint = re.search(r'(?m)^argument-hint: "\[(.*)\]"', COMMANDS[c["command"]])
-        if not hint or hint.group(1).split(" · ") != needs(c["command"]):
+        if not hint or hint.group(1).replace("*", "").split(" · ") != needs(c["command"]):
             wrong.append("%s: argument-hint and Needs differ" % c["command"])
     wrong += ["command without a case: %s" % n for n in COMMANDS if n not in {c["command"] for c in MENU["commands"]}]
     wrong += ["no skill %s" % c["skill"] for c in MENU["commands"] + MENU.get("jobs", []) if c["skill"] not in SKILLS]

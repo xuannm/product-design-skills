@@ -1,11 +1,11 @@
 ---
 description: "Plan the work of the design team for a month or a quarter, or tell its state."
-argument-hint: "[period · list of work · who is there]"
+argument-hint: "[period · list of work* · who is there]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: period · list of work · who is there. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: period · list of work* · who is there. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-ux-roadmap`, page `references/team-plan.md`. Work that belongs whole to one field: the entry skill of that field first.
 

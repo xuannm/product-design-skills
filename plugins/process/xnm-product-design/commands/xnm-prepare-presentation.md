@@ -1,11 +1,11 @@
 ---
 description: "Prepare a presentation to align with other teams and decide."
-argument-hint: "[topic or design link · who will be there · what they decide]"
+argument-hint: "[topic or design link* · who will be there · what they decide]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: topic or design link · who will be there · what they decide. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: topic or design link* · who will be there · what they decide. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-workflows`, page `references/topic-life.md`, "To align", with `xnm-findings-presentation`. Work that belongs whole to one field: the entry skill of that field first.
 

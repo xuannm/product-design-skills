@@ -1,11 +1,11 @@
 ---
 description: "Go on with a topic: comments, feedback, or the next version."
-argument-hint: "[topic card or design link · feedback or next step]"
+argument-hint: "[topic card or design link* · feedback or next step]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: topic card or design link · feedback or next step. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: topic card or design link* · feedback or next step. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-workflows`, page `references/topic-life.md`. Work that belongs whole to one field: the entry skill of that field first.
 

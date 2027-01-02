@@ -1,11 +1,11 @@
 ---
 description: "Check what is ready for a baseline, decide what goes in, freeze it and write what changed."
-argument-hint: "[design link · date · what was promised]"
+argument-hint: "[design link* · date · what was promised]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: design link · date · what was promised. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: design link* · date · what was promised. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-baseline`, page `references/before-the-date.md` first. Work that belongs whole to one field: the entry skill of that field first.
 

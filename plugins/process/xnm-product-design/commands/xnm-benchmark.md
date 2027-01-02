@@ -1,11 +1,11 @@
 ---
 description: "Collect pictures and documents on how others do one thing, or compare them side by side."
-argument-hint: "[subject · makers or products · markets · collect or compare]"
+argument-hint: "[subject* · makers or products · markets · collect or compare]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: subject · makers or products · markets · collect or compare. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: subject* · makers or products · markets · collect or compare. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-benchmark-research`. Work that belongs whole to one field: the entry skill of that field first.
 

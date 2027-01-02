@@ -1,11 +1,11 @@
 ---
 description: "Read technical documents: what the design has to do, and what to ask the engineers."
-argument-hint: "[technical document · feature it is for]"
+argument-hint: "[technical document* · feature it is for]"
 ---
 
 Material: $ARGUMENTS
 
-Needs: technical document · feature it is for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: technical document* · feature it is for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-technical-input-to-design`. Work that belongs whole to one field: the entry skill of that field first.
 
